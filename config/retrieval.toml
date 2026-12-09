@@ -1,0 +1,63 @@
+# Piano 03 — retrieval.
+
+[ingressi]
+domande = "data/dataset/domande.jsonl"
+chunking = "risultati/chunking"     # <chunking>/chunks.jsonl
+corpus = "data/corpus"
+
+[valutazione]
+k = 5
+top_salvati = 100                   # risultati salvati per domanda
+soglia_rilevanza = 0.5              # quota dell'evidenza o del chunk coperta
+
+[chunking]
+# il testo dei chunk late è quello del fixed: late cambia solo gli embedding
+tecniche = ["fixed", "late", "semantic_minilm", "fixed_450", "contextual", "fixed_300", "fixed_400", "contextual_400"]
+testo_late = "fixed"
+# chunking che esegui_retrieval.py lancia di default (--tutte per tutti): i nuovi del piano 04
+da_eseguire = ["fixed_400", "contextual_400"]
+
+[ibrido]
+# piano 05: fusione RRF dei ranking già salvati (scripts/retrieval/esegui_ibrido.py)
+tecniche = ["contextual", "fixed_450", "fixed_300", "fixed_400", "contextual_400"]
+retriever = ["bm25", "colbert"]
+k_rrf = 60                          # Cormack et al. 2009
+# piano 06: chunking di cui salvare anche la fusione per somma degli z-score (<chunking>__ibrido_somma)
+somma = ["contextual"]
+
+[contextual]
+# piano 04: chunk di `base` con davanti il contesto generato da un LLM (contextual retrieval di Anthropic)
+base = "fixed_450"
+contesti = "risultati/chunking/contextual/contesti.jsonl"
+# generazione (scripts/chunking/genera_contesti.py): OpenRouter, solo il fornitore DeepSeek, senza ragionamento
+modello = "deepseek/deepseek-v4.1-flash-1017"
+fornitore = "deepseek"
+max_tokens = 200
+temperature = 0
+paralleli = 8
+budget = 5.0                        # dollari, tetto di spesa complessivo
+
+[contextual_400]
+# come contextual, su chunk da 400 token: chunk + contesto non vengono troncati dai 512 di ColBERT e DPR.
+# Parametri di generazione: quelli di [contextual].
+base = "fixed_400"
+contesti = "risultati/chunking/contextual_400/contesti.jsonl"
+
+[bm25]
+k1 = 1.5
+b = 0.75
+
+[dpr]
+domanda = "facebook/dpr-question_encoder-single-nq-base"
+contesto = "facebook/dpr-ctx_encoder-single-nq-base"
+max_token = 512
+late_overlap = 128
+
+[colbert]
+checkpoint = "colbert-ir/colbertv2.0"
+doc_maxlen = 512
+query_maxlen = 32
+late_overlap = 128
+
+[uscita]
+cartella = "risultati/retrieval"

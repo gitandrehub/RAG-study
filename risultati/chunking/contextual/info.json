@@ -1,0 +1,32 @@
+{
+  "parametri": {
+    "modello": "deepseek/deepseek-v4.1-flash-1017",
+    "fornitore": "deepseek",
+    "max_tokens": 200,
+    "temperature": 0
+  },
+  "base": "fixed_450",
+  "ultima_esecuzione": {
+    "chunk_totali": 3720,
+    "con_contesto": 3720,
+    "gia_fatti": 36,
+    "fatti_ora": 3684,
+    "mancanti": 0,
+    "errori": 0,
+    "costo_totale": 0.996902,
+    "chunk_senza_costo": 0,
+    "quota_token_da_cache": 0.9654,
+    "token_prompt": 107460098,
+    "token_risposta": 214543,
+    "fermato_per_budget": false,
+    "durata_s": 751.3
+  },
+  "token_contesti_bert": {
+    "n": 3720,
+    "min": 34,
+    "mediana": 62.0,
+    "p90": 73.0,
+    "max": 103,
+    "oltre_70": 544
+  }
+}

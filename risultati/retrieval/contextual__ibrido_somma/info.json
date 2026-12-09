@@ -1,0 +1,12 @@
+{
+  "chunking": "contextual",
+  "retriever": "ibrido_somma",
+  "fonti": [
+    "contextual__bm25",
+    "contextual__colbert"
+  ],
+  "fusione": "somma degli z-score per domanda (piano 05, task 6)",
+  "top_salvati": 100,
+  "n_domande": 75,
+  "n_chunk": 3720
+}

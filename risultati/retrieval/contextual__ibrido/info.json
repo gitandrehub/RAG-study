@@ -1,0 +1,12 @@
+{
+  "chunking": "contextual",
+  "retriever": "ibrido",
+  "fonti": [
+    "contextual__bm25",
+    "contextual__colbert"
+  ],
+  "k_rrf": 60,
+  "top_salvati": 100,
+  "n_domande": 75,
+  "n_chunk": 3720
+}

@@ -1,0 +1,8282 @@
+{
+  "500__naive": {
+    "aggregati": {
+      "totale": {
+        "n": 75,
+        "hit": [
+          0.44125925925925924,
+          0.44126844225984563
+        ],
+        "failed": [
+          0.5587407407407408,
+          0.44126844225984563
+        ],
+        "ndcg": [
+          0.36843444245357354,
+          0.3846038736522566
+        ],
+        "mrr": [
+          0.4093333333333333,
+          0.4284099801721607
+        ]
+      },
+      "per_tipo": {
+        "specifica": {
+          "n": 40,
+          "hit": [
+            0.55,
+            0.4716990566028302
+          ],
+          "failed": [
+            0.45,
+            0.4716990566028302
+          ],
+          "ndcg": [
+            0.4628299965233017,
+            0.42576367793231557
+          ],
+          "mrr": [
+            0.45916666666666667,
+            0.444752584153382
+          ]
+        },
+        "sparsa": {
+          "n": 20,
+          "hit": [
+            0.3158333333333333,
+            0.29624853492370967
+          ],
+          "failed": [
+            0.6841666666666667,
+            0.29624853492370967
+          ],
+          "ndcg": [
+            0.2863816219009395,
+            0.278585776821635
+          ],
+          "mrr": [
+            0.4291666666666667,
+            0.41772781542264786
+          ]
+        },
+        "generale_lunga": {
+          "n": 8,
+          "hit": [
+            0.4583333333333333,
+            0.46955948623269356
+          ],
+          "failed": [
+            0.5416666666666666,
+            0.46955948623269356
+          ],
+          "ndcg": [
+            0.3433860077824047,
+            0.36882920435105404
+          ],
+          "mrr": [
+            0.375,
+            0.414578098794425
+          ]
+        },
+        "generale_breve": {
+          "n": 7,
+          "hit": [
+            0.15873015873015875,
+            0.34558001677900385
+          ],
+          "failed": [
+            0.8412698412698413,
+            0.34558001677900385
+          ],
+          "ndcg": [
+            0.0920946889725601,
+            0.15670828085071772
+          ],
+          "mrr": [
+            0.10714285714285714,
+            0.1821078397711709
+          ]
+        }
+      }
+    },
+    "per_domanda": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8503449055347546,
+        "mrr": 1.0
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.3065735963827292,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2640681225725909,
+        "mrr": 0.25
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 4,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.2960819109658652,
+        "mrr": 0.5
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.23463936301137822,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 6,
+        "hit": 0.4,
+        "failed": 0.6,
+        "ndcg": 0.36005461457723403,
+        "mrr": 0.5
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "n_evidenze": 4,
+        "n_rilevanti": 3,
+        "hit": 0.75,
+        "failed": 0.25,
+        "ndcg": 0.7039180890341347,
+        "mrr": 1.0
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8772153153380493,
+        "mrr": 1.0
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2960819109658652,
+        "mrr": 0.5
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "n_evidenze": 3,
+        "n_rilevanti": 5,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.48522855511632257,
+        "mrr": 1.0
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "n_evidenze": 4,
+        "n_rilevanti": 6,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "n_evidenze": 10,
+        "n_rilevanti": 11,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "n_evidenze": 9,
+        "n_rilevanti": 10,
+        "hit": 0.1111111111111111,
+        "failed": 0.8888888888888888,
+        "ndcg": 0.21398626473452756,
+        "mrr": 0.5
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      }
+    ],
+    "documento": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 2
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 3
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 4
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 2
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 3
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 4
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 5
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.2,
+        "documenti": 5
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 5
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 5
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 3
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 4
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "doc_hit": 0.2,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 5
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      }
+    ]
+  },
+  "500__late": {
+    "aggregati": {
+      "totale": {
+        "n": 75,
+        "hit": [
+          0.5655555555555555,
+          0.4343435517970243
+        ],
+        "failed": [
+          0.43444444444444447,
+          0.4343435517970243
+        ],
+        "ndcg": [
+          0.46167046036083015,
+          0.3793086531552607
+        ],
+        "mrr": [
+          0.5033333333333333,
+          0.43235787645575896
+        ]
+      },
+      "per_tipo": {
+        "specifica": {
+          "n": 40,
+          "hit": [
+            0.7125,
+            0.41664583281247397
+          ],
+          "failed": [
+            0.2875,
+            0.41664583281247397
+          ],
+          "ndcg": [
+            0.5784351926499096,
+            0.3819211405988699
+          ],
+          "mrr": [
+            0.56875,
+            0.415785526644046
+          ]
+        },
+        "sparsa": {
+          "n": 20,
+          "hit": [
+            0.4791666666666667,
+            0.330524625070172
+          ],
+          "failed": [
+            0.5208333333333333,
+            0.330524625070172
+          ],
+          "ndcg": [
+            0.42023198347276713,
+            0.3071733271199215
+          ],
+          "mrr": [
+            0.5583333333333333,
+            0.4225419111362406
+          ]
+        },
+        "generale_lunga": {
+          "n": 8,
+          "hit": [
+            0.4166666666666667,
+            0.4639803635691685
+          ],
+          "failed": [
+            0.5833333333333334,
+            0.4639803635691685
+          ],
+          "ndcg": [
+            0.3065384247548843,
+            0.35164838227051404
+          ],
+          "mrr": [
+            0.4166666666666667,
+            0.4639803635691685
+          ]
+        },
+        "generale_breve": {
+          "n": 7,
+          "hit": [
+            0.14285714285714285,
+            0.3499271061118826
+          ],
+          "failed": [
+            0.8571428571428571,
+            0.3499271061118826
+          ],
+          "ndcg": [
+            0.09013282193877965,
+            0.22077942282714336
+          ],
+          "mrr": [
+            0.07142857142857142,
+            0.1749635530559413
+          ]
+        }
+      }
+    },
+    "per_domanda": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.3065735963827292,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.9197207891481876,
+        "mrr": 1.0
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.3065735963827292,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 4,
+        "hit": 0.6,
+        "failed": 0.4,
+        "ndcg": 0.34620964322385606,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.23463936301137822,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6509209298071326,
+        "mrr": 0.5
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8529278650606567,
+        "mrr": 1.0
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.7039180890341347,
+        "mrr": 1.0
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 6,
+        "hit": 0.4,
+        "failed": 0.6,
+        "ndcg": 0.3156484524795145,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "n_evidenze": 4,
+        "n_rilevanti": 3,
+        "hit": 0.75,
+        "failed": 0.25,
+        "ndcg": 0.7653606369886217,
+        "mrr": 1.0
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.3065735963827292,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "n_evidenze": 3,
+        "n_rilevanti": 5,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.3391602052736161,
+        "mrr": 1.0
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "n_evidenze": 4,
+        "n_rilevanti": 6,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "n_evidenze": 10,
+        "n_rilevanti": 11,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "n_evidenze": 9,
+        "n_rilevanti": 10,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      }
+    ],
+    "documento": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.2,
+        "documenti": 5
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 3
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.2,
+        "documenti": 4
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.2,
+        "documenti": 4
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 5
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "doc_hit": 0.25,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 4
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "doc_hit": 0.2,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 3
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      }
+    ]
+  },
+  "256__naive": {
+    "aggregati": {
+      "totale": {
+        "n": 75,
+        "hit": [
+          0.4952592592592593,
+          0.4597196258924857
+        ],
+        "failed": [
+          0.5047407407407407,
+          0.4597196258924857
+        ],
+        "ndcg": [
+          0.40003172016524097,
+          0.4013599693780871
+        ],
+        "mrr": [
+          0.4266666666666667,
+          0.4416635220013836
+        ]
+      },
+      "per_tipo": {
+        "specifica": {
+          "n": 40,
+          "hit": [
+            0.65,
+            0.4636809247747852
+          ],
+          "failed": [
+            0.35,
+            0.4636809247747852
+          ],
+          "ndcg": [
+            0.504612410021129,
+            0.4134855720359438
+          ],
+          "mrr": [
+            0.48166666666666663,
+            0.44193073866588845
+          ]
+        },
+        "sparsa": {
+          "n": 20,
+          "hit": [
+            0.30166666666666664,
+            0.30938559185011255
+          ],
+          "failed": [
+            0.6983333333333334,
+            0.30938559185011255
+          ],
+          "ndcg": [
+            0.2613340515737669,
+            0.28533081637362
+          ],
+          "mrr": [
+            0.395,
+            0.4306680856529771
+          ]
+        },
+        "generale_lunga": {
+          "n": 8,
+          "hit": [
+            0.375,
+            0.4841229182759271
+          ],
+          "failed": [
+            0.625,
+            0.4841229182759271
+          ],
+          "ndcg": [
+            0.3596519144172562,
+            0.4656595743018249
+          ],
+          "mrr": [
+            0.375,
+            0.4841229182759271
+          ]
+        },
+        "generale_breve": {
+          "n": 7,
+          "hit": [
+            0.30158730158730157,
+            0.44330920773869653
+          ],
+          "failed": [
+            0.6984126984126985,
+            0.44330920773869653
+          ],
+          "ndcg": [
+            0.24485518067636108,
+            0.3537779176195673
+          ],
+          "mrr": [
+            0.2619047619047619,
+            0.3547539148988414
+          ]
+        }
+      }
+    },
+    "per_domanda": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.2
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.9197207891481876,
+        "mrr": 1.0
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 4,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5855700749881525,
+        "mrr": 1.0
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.2
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5012658353418871,
+        "mrr": 0.25
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.9197207891481876,
+        "mrr": 1.0
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 4,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.7039180890341347,
+        "mrr": 1.0
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 5,
+        "hit": 0.2,
+        "failed": 0.8,
+        "ndcg": 0.13120507751234178,
+        "mrr": 0.2
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "n_evidenze": 4,
+        "n_rilevanti": 3,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.2960819109658652,
+        "mrr": 0.5
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8772153153380493,
+        "mrr": 1.0
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "n_evidenze": 3,
+        "n_rilevanti": 6,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "n_evidenze": 4,
+        "n_rilevanti": 5,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "n_evidenze": 10,
+        "n_rilevanti": 11,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "n_evidenze": 9,
+        "n_rilevanti": 10,
+        "hit": 0.1111111111111111,
+        "failed": 0.8888888888888888,
+        "ndcg": 0.21398626473452756,
+        "mrr": 0.5
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      }
+    ],
+    "documento": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.2,
+        "documenti": 2
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 3
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.25,
+        "documenti": 3
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 4
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 5
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "doc_hit": 0.25,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "doc_hit": 0.4,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      }
+    ]
+  },
+  "256__late": {
+    "aggregati": {
+      "totale": {
+        "n": 75,
+        "hit": [
+          0.4777777777777778,
+          0.43200080018215786
+        ],
+        "failed": [
+          0.5222222222222221,
+          0.43200080018215786
+        ],
+        "ndcg": [
+          0.40101538194902675,
+          0.38751494113742585
+        ],
+        "mrr": [
+          0.44622222222222224,
+          0.43510384740276814
+        ]
+      },
+      "per_tipo": {
+        "specifica": {
+          "n": 40,
+          "hit": [
+            0.5625,
+            0.46351240544347894
+          ],
+          "failed": [
+            0.4375,
+            0.46351240544347894
+          ],
+          "ndcg": [
+            0.4872558571010056,
+            0.4328395755574258
+          ],
+          "mrr": [
+            0.48624999999999996,
+            0.44777051879282986
+          ]
+        },
+        "sparsa": {
+          "n": 20,
+          "hit": [
+            0.4041666666666667,
+            0.2772821968079932
+          ],
+          "failed": [
+            0.5958333333333334,
+            0.2772821968079932
+          ],
+          "ndcg": [
+            0.32824221561928496,
+            0.22187423593307315
+          ],
+          "mrr": [
+            0.4883333333333334,
+            0.40760479225184126
+          ]
+        },
+        "generale_lunga": {
+          "n": 8,
+          "hit": [
+            0.5,
+            0.5
+          ],
+          "failed": [
+            0.5,
+            0.5
+          ],
+          "ndcg": [
+            0.4055096182921145,
+            0.4269832300159122
+          ],
+          "mrr": [
+            0.4375,
+            0.46351240544347894
+          ]
+        },
+        "generale_breve": {
+          "n": 7,
+          "hit": [
+            0.17857142857142858,
+            0.3462628469583092
+          ],
+          "failed": [
+            0.8214285714285714,
+            0.3462628469583092
+          ],
+          "ndcg": [
+            0.11099972905916629,
+            0.21816171518559777
+          ],
+          "mrr": [
+            0.10714285714285714,
+            0.1821078397711709
+          ]
+        }
+      }
+    },
+    "per_domanda": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6934264036172708,
+        "mrr": 0.5
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 4,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.5413996682199069,
+        "mrr": 1.0
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2640681225725909,
+        "mrr": 0.25
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 4,
+        "hit": 0.6,
+        "failed": 0.4,
+        "ndcg": 0.36331756126716835,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.2960819109658652,
+        "mrr": 0.5
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5437713091520254,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 5,
+        "hit": 0.4,
+        "failed": 0.6,
+        "ndcg": 0.48522855511632257,
+        "mrr": 1.0
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "n_evidenze": 4,
+        "n_rilevanti": 3,
+        "hit": 0.75,
+        "failed": 0.25,
+        "ndcg": 0.5307212739772434,
+        "mrr": 0.5
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "n_evidenze": 3,
+        "n_rilevanti": 6,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "n_evidenze": 4,
+        "n_rilevanti": 5,
+        "hit": 0.25,
+        "failed": 0.75,
+        "ndcg": 0.14606834984270645,
+        "mrr": 0.25
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "n_evidenze": 10,
+        "n_rilevanti": 11,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "n_evidenze": 9,
+        "n_rilevanti": 10,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      }
+    ],
+    "documento": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 2
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 5
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 2
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 3
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 2
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 5
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 4
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "doc_hit": 0.75,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 4
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 5
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "doc_hit": 0.2,
+        "doc_mrr": 0.2,
+        "documenti": 4
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      }
+    ]
+  },
+  "128__naive": {
+    "aggregati": {
+      "totale": {
+        "n": 75,
+        "hit": [
+          0.45555555555555555,
+          0.4653420353638205
+        ],
+        "failed": [
+          0.5444444444444445,
+          0.4653420353638205
+        ],
+        "ndcg": [
+          0.3720573591163367,
+          0.4002118272862132
+        ],
+        "mrr": [
+          0.41311111111111115,
+          0.45209220080055723
+        ]
+      },
+      "per_tipo": {
+        "specifica": {
+          "n": 40,
+          "hit": [
+            0.5708333333333333,
+            0.48288413033908384
+          ],
+          "failed": [
+            0.4291666666666667,
+            0.48288413033908384
+          ],
+          "ndcg": [
+            0.4809377825554237,
+            0.43379708337739975
+          ],
+          "mrr": [
+            0.4945833333333334,
+            0.4590507642588853
+          ]
+        },
+        "sparsa": {
+          "n": 20,
+          "hit": [
+            0.31666666666666665,
+            0.3492054473292827
+          ],
+          "failed": [
+            0.6833333333333333,
+            0.3492054473292827
+          ],
+          "ndcg": [
+            0.28007859340071056,
+            0.30236610284061083
+          ],
+          "mrr": [
+            0.4125,
+            0.45603590867386745
+          ]
+        },
+        "generale_lunga": {
+          "n": 8,
+          "hit": [
+            0.375,
+            0.4841229182759271
+          ],
+          "failed": [
+            0.625,
+            0.4841229182759271
+          ],
+          "ndcg": [
+            0.20431777567758772,
+            0.29551598530860795
+          ],
+          "mrr": [
+            0.2125,
+            0.34072532926097526
+          ]
+        },
+        "generale_breve": {
+          "n": 7,
+          "hit": [
+            0.2857142857142857,
+            0.45175395145262565
+          ],
+          "failed": [
+            0.7142857142857143,
+            0.45175395145262565
+          ],
+          "ndcg": [
+            0.20438236543905616,
+            0.3571868735703438
+          ],
+          "mrr": [
+            0.17857142857142858,
+            0.3462628469583092
+          ]
+        }
+      }
+    },
+    "per_domanda": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8503449055347546,
+        "mrr": 1.0
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6240505200038379,
+        "mrr": 0.5
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 4,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.6713860725233041,
+        "mrr": 1.0
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 5,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "n_evidenze": 4,
+        "n_rilevanti": 3,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2640681225725909,
+        "mrr": 0.25
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8772153153380493,
+        "mrr": 1.0
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 4,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6934264036172708,
+        "mrr": 0.5
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.23719771276929622,
+        "mrr": 0.2
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 3,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.7039180890341347,
+        "mrr": 1.0
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "n_evidenze": 3,
+        "n_rilevanti": 10,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "n_evidenze": 4,
+        "n_rilevanti": 5,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "n_evidenze": 10,
+        "n_rilevanti": 11,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "n_evidenze": 9,
+        "n_rilevanti": 10,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.43067655807339306,
+        "mrr": 0.25
+      }
+    ],
+    "documento": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 5
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 2
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.2,
+        "documenti": 5
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "doc_hit": 0.25,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 5
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "doc_hit": 0.25,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "doc_hit": 0.2,
+        "doc_mrr": 0.5,
+        "documenti": 4
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      }
+    ]
+  },
+  "128__late": {
+    "aggregati": {
+      "totale": {
+        "n": 75,
+        "hit": [
+          0.41533333333333333,
+          0.4456602259985033
+        ],
+        "failed": [
+          0.5846666666666667,
+          0.4456602259985033
+        ],
+        "ndcg": [
+          0.3494250481802174,
+          0.39647368325015125
+        ],
+        "mrr": [
+          0.3755555555555556,
+          0.43170062786468755
+        ]
+      },
+      "per_tipo": {
+        "specifica": {
+          "n": 40,
+          "hit": [
+            0.475,
+            0.4866980583482946
+          ],
+          "failed": [
+            0.525,
+            0.4866980583482946
+          ],
+          "ndcg": [
+            0.4032496743370917,
+            0.43277988215888386
+          ],
+          "mrr": [
+            0.3875,
+            0.43523221771065307
+          ]
+        },
+        "sparsa": {
+          "n": 20,
+          "hit": [
+            0.35750000000000004,
+            0.2981179390032669
+          ],
+          "failed": [
+            0.6425,
+            0.2981179390032669
+          ],
+          "ndcg": [
+            0.2806699770866212,
+            0.2525663997969999
+          ],
+          "mrr": [
+            0.38333333333333336,
+            0.3894440481849308
+          ]
+        },
+        "generale_lunga": {
+          "n": 8,
+          "hit": [
+            0.5,
+            0.5
+          ],
+          "failed": [
+            0.5,
+            0.5
+          ],
+          "ndcg": [
+            0.4329365122875266,
+            0.44715262341167855
+          ],
+          "mrr": [
+            0.5,
+            0.5
+          ]
+        },
+        "generale_breve": {
+          "n": 7,
+          "hit": [
+            0.14285714285714285,
+            0.3499271061118826
+          ],
+          "failed": [
+            0.8571428571428571,
+            0.3499271061118826
+          ],
+          "ndcg": [
+            0.14285714285714285,
+            0.3499271061118826
+          ],
+          "mrr": [
+            0.14285714285714285,
+            0.3499271061118826
+          ]
+        }
+      }
+    },
+    "per_domanda": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6934264036172708,
+        "mrr": 0.5
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5437713091520254,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6309297535714575,
+        "mrr": 0.5
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "n_evidenze": 2,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 4,
+        "hit": 0.4,
+        "failed": 0.6,
+        "ndcg": 0.16812753627111746,
+        "mrr": 0.25
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.23463936301137822,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2640681225725909,
+        "mrr": 0.25
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.3333333333333333,
+        "failed": 0.6666666666666667,
+        "ndcg": 0.46927872602275644,
+        "mrr": 1.0
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "n_evidenze": 5,
+        "n_rilevanti": 5,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "n_evidenze": 4,
+        "n_rilevanti": 3,
+        "hit": 0.75,
+        "failed": 0.25,
+        "ndcg": 0.7653606369886217,
+        "mrr": 1.0
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.5706417189553201,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2640681225725909,
+        "mrr": 0.25
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.38685280723454163,
+        "mrr": 0.5
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "n_evidenze": 3,
+        "n_rilevanti": 2,
+        "hit": 0.6666666666666666,
+        "failed": 0.33333333333333337,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "n_evidenze": 2,
+        "n_rilevanti": 2,
+        "hit": 0.5,
+        "failed": 0.5,
+        "ndcg": 0.2640681225725909,
+        "mrr": 0.25
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 3,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.6131471927654584,
+        "mrr": 1.0
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 4,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 2,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 0.8503449055347546,
+        "mrr": 1.0
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "n_evidenze": 1,
+        "n_rilevanti": 3,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "n_evidenze": 3,
+        "n_rilevanti": 10,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "n_evidenze": 4,
+        "n_rilevanti": 5,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "n_evidenze": 10,
+        "n_rilevanti": 11,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "n_evidenze": 9,
+        "n_rilevanti": 10,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 0.0,
+        "failed": 1.0,
+        "ndcg": 0.0,
+        "mrr": 0.0
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "n_evidenze": 1,
+        "n_rilevanti": 1,
+        "hit": 1.0,
+        "failed": 0.0,
+        "ndcg": 1.0,
+        "mrr": 1.0
+      }
+    ],
+    "documento": [
+      {
+        "id": "S001",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S002",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S003",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 2
+      },
+      {
+        "id": "S004",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S005",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S006",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S007",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S008",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S009",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 2
+      },
+      {
+        "id": "S010",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S011",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S012",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S013",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S014",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S015",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S016",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S017",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "S018",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.25,
+        "documenti": 2
+      },
+      {
+        "id": "S019",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 4
+      },
+      {
+        "id": "S020",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S021",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S022",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 2
+      },
+      {
+        "id": "S023",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S024",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S025",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S026",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "S027",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S028",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S029",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S030",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 2
+      },
+      {
+        "id": "S031",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S032",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S033",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S034",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S035",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 3
+      },
+      {
+        "id": "S036",
+        "tipo": "specifica",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S037",
+        "tipo": "specifica",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 2
+      },
+      {
+        "id": "S038",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "S039",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "S040",
+        "tipo": "specifica",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P001",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P002",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P003",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P004",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "P005",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P006",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "P007",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P008",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "P009",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P010",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P011",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 0.5,
+        "documenti": 3
+      },
+      {
+        "id": "P012",
+        "tipo": "sparsa",
+        "doc_hit": 0.6666666666666666,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P013",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P014",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P015",
+        "tipo": "sparsa",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P016",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P017",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "P018",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "P019",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "P020",
+        "tipo": "sparsa",
+        "doc_hit": 0.5,
+        "doc_mrr": 0.25,
+        "documenti": 5
+      },
+      {
+        "id": "G001",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 2
+      },
+      {
+        "id": "G002",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G003",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G004",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "G005",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      },
+      {
+        "id": "G006",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 2
+      },
+      {
+        "id": "G007",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "G008",
+        "tipo": "generale_lunga",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B001",
+        "tipo": "generale_breve",
+        "doc_hit": 0.5,
+        "doc_mrr": 1.0,
+        "documenti": 4
+      },
+      {
+        "id": "B002",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B003",
+        "tipo": "generale_breve",
+        "doc_hit": 0.25,
+        "doc_mrr": 1.0,
+        "documenti": 5
+      },
+      {
+        "id": "B004",
+        "tipo": "generale_breve",
+        "doc_hit": 0.2,
+        "doc_mrr": 0.3333333333333333,
+        "documenti": 3
+      },
+      {
+        "id": "B005",
+        "tipo": "generale_breve",
+        "doc_hit": 0.0,
+        "doc_mrr": 0.0,
+        "documenti": 3
+      },
+      {
+        "id": "B006",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 1
+      },
+      {
+        "id": "B007",
+        "tipo": "generale_breve",
+        "doc_hit": 1.0,
+        "doc_mrr": 1.0,
+        "documenti": 3
+      }
+    ]
+  }
+}

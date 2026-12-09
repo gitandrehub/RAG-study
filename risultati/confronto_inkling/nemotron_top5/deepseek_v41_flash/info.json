@@ -1,0 +1,30 @@
+{
+  "modello": "deepseek_v41_flash",
+  "id": "deepseek/deepseek-v4.1-flash-1017",
+  "gruppo": "grande",
+  "ranking": "risultati/reranking/nemotron_top5_control/ranking.jsonl",
+  "chunking": "contextual",
+  "k": 5,
+  "soglia": null,
+  "temperature": 0,
+  "max_tokens": 8000,
+  "max_token_risposta": 90,
+  "riepilogo": {
+    "domande": 75,
+    "astenuti": 4,
+    "non_chiamati": 0,
+    "errori": 0,
+    "risposte_senza_citazioni": 0,
+    "costo": 0.022663,
+    "senza_costo": 0,
+    "latenza_p50_s": 1.55,
+    "latenza_p95_s": 3.63,
+    "prompt_tokens_medi": 2377.3,
+    "completion_tokens_medi": 210.6,
+    "reasoning_tokens_medi": 158.1,
+    "fatte_ora": 75,
+    "spesa_ora": 0.022663,
+    "fermato_per_budget": false,
+    "durata_s": 35.4
+  }
+}

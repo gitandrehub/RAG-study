@@ -1,0 +1,22 @@
+{
+  "chunking": "contextual_400",
+  "retriever": "colbert",
+  "n_chunk": 4184,
+  "n_domande": 75,
+  "late": false,
+  "parametri": {
+    "checkpoint": "colbert-ir/colbertv2.0",
+    "doc_maxlen": 512,
+    "query_maxlen": 32,
+    "late_overlap": 128
+  },
+  "dispositivo": "cuda (Tesla T4)",
+  "tempo_caricamento_s": 9.0,
+  "vettori_token": 1319150,
+  "tempo_indicizzazione_s": 38.8,
+  "tempo_medio_query_ms": 25.4,
+  "chunk_troncati": 0,
+  "quota_troncati": 0.0,
+  "picco_memoria_mb": 2341,
+  "picco_memoria_gpu_mb": 1288
+}

@@ -1,0 +1,10 @@
+Similarità coseno risposta ↔ riferimento (jinaai/jina-embeddings-v2-small-en), 75 domande
+Cella: score con astensione = 0 (score sulle sole risposte, astenuti)
+Pavimento (coseno medio tra riferimenti di domande diverse): 0.740
+Token medi delle risposte di riferimento (tokenizer jina): 60.3
+
+modello | gruppo | specifica | sparsa | generale_lunga | generale_breve | totale | IC 95% totale | token risposta
+deepseek_v41_flash | grande | 0.950 (0.950, ast 0) | 0.888 (0.935, ast 1) | 0.926 (0.926, ast 0) | 0.885 (0.885, ast 0) | 0.925 (0.938, ast 1) | [0.896, 0.944] | 67.6
+kimi_k3 | grande | 0.953 (0.953, ast 0) | 0.895 (0.942, ast 1) | 0.939 (0.939, ast 0) | 0.855 (0.855, ast 0) | 0.927 (0.939, ast 1) | [0.898, 0.946] | 81.6
+inkling_2_mini | locale | 0.945 (0.945, ast 0) | 0.933 (0.933, ast 0) | 0.947 (0.947, ast 0) | 0.915 (0.915, ast 0) | 0.939 (0.939, ast 0) | [0.931, 0.947] | 81.1
+qwen38_27b | locale | 0.944 (0.944, ast 0) | 0.885 (0.931, ast 1) | 0.942 (0.942, ast 0) | 0.867 (0.867, ast 0) | 0.921 (0.933, ast 1) | [0.892, 0.939] | 67.4

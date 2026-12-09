@@ -1,0 +1,12 @@
+{
+  "tecnica": "fixed_450",
+  "n_documenti": 78,
+  "parametri": {
+    "dimensione": 450,
+    "overlap": 45,
+    "tokenizer": "jinaai/jina-embeddings-v2-small-en"
+  },
+  "durata_s": 3.6,
+  "n_chunk": 3720,
+  "picco_memoria_mb": 506
+}

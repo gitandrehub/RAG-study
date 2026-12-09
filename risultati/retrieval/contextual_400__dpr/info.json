@@ -1,0 +1,21 @@
+{
+  "chunking": "contextual_400",
+  "retriever": "dpr",
+  "n_chunk": 4184,
+  "n_domande": 75,
+  "late": false,
+  "parametri": {
+    "domanda": "facebook/dpr-question_encoder-single-nq-base",
+    "contesto": "facebook/dpr-ctx_encoder-single-nq-base",
+    "max_token": 512,
+    "late_overlap": 128
+  },
+  "dispositivo": "cuda (Tesla T4)",
+  "tempo_caricamento_s": 9.6,
+  "tempo_indicizzazione_s": 121.5,
+  "tempo_medio_query_ms": 11.8,
+  "chunk_troncati": 0,
+  "quota_troncati": 0.0,
+  "picco_memoria_mb": 1779,
+  "picco_memoria_gpu_mb": 1117
+}

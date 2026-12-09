@@ -1,0 +1,17 @@
+{
+  "modello": "jina_reranker_v3",
+  "partenza_candidati": 30,
+  "n_domande": 75,
+  "tempo_caricamento_s": 5.7,
+  "ms_per_domanda": 4502.5,
+  "picco_gpu_mb": 2558,
+  "troncati": null,
+  "coppie": 2250,
+  "repo": "jinaai/jina-reranker-v3",
+  "tipo": "jina",
+  "dtype": "fp16",
+  "max_token": 1024,
+  "dispositivo": "cuda (Tesla T4)",
+  "partenza": "contextual__ibrido_somma",
+  "chunking": "contextual"
+}

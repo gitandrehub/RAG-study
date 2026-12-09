@@ -1,0 +1,12 @@
+{
+  "dimensione": 256,
+  "overlap": 26,
+  "n_chunk": 6524,
+  "modello": "jinaai/jina-embeddings-v2-small-en",
+  "dispositivo": "cuda",
+  "l_max": 8192,
+  "overlap_late": 512,
+  "metodo": "late",
+  "tempo_embedding_s": 154.7,
+  "coseno_con_late_piano01": null
+}

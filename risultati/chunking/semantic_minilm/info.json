@@ -1,0 +1,13 @@
+{
+  "tecnica": "semantic_minilm",
+  "n_documenti": 78,
+  "parametri": {
+    "percentile": 95.0,
+    "tipo": "sentence-transformers",
+    "nome": "sentence-transformers/all-MiniLM-L6-v2",
+    "prefisso": ""
+  },
+  "durata_s": 302.4,
+  "n_chunk": 3536,
+  "picco_memoria_mb": 1057
+}

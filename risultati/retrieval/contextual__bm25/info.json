@@ -1,0 +1,19 @@
+{
+  "chunking": "contextual",
+  "retriever": "bm25",
+  "n_chunk": 3720,
+  "n_domande": 75,
+  "late": false,
+  "parametri": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "dispositivo": "cpu",
+  "tempo_caricamento_s": 0.0,
+  "tempo_indicizzazione_s": 0.9,
+  "tempo_medio_query_ms": 6.9,
+  "chunk_troncati": 0,
+  "quota_troncati": 0.0,
+  "picco_memoria_mb": 211,
+  "picco_memoria_gpu_mb": null
+}

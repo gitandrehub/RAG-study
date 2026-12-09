@@ -1,0 +1,17 @@
+{
+  "modello": "ms_marco_minilm_l12",
+  "partenza_candidati": 30,
+  "n_domande": 75,
+  "tempo_caricamento_s": 15.5,
+  "ms_per_domanda": 387.0,
+  "picco_gpu_mb": 283,
+  "troncati": 2187,
+  "coppie": 2250,
+  "repo": "cross-encoder/ms-marco-MiniLM-L12-v2",
+  "tipo": "seqcls",
+  "dtype": "fp32",
+  "max_token": 512,
+  "dispositivo": "cuda (Tesla T4)",
+  "partenza": "contextual__ibrido_somma",
+  "chunking": "contextual"
+}

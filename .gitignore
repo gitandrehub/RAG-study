@@ -1,0 +1,30 @@
+.env
+venv/
+__pycache__/
+agents/
+
+# Corpus
+data/corpus/
+paper/
+data/dataset/lavoro
+data/dataset/revisione.md
+
+# Output del chunking
+risultati/chunking/*/chunks.jsonl
+risultati/chunking/*/embedding.npy
+risultati/chunking/cache/
+risultati/chunking/controllo_frasi_*.txt
+# contesti generati da un LLM sul corpus
+risultati/chunking/contextual*/contesti.jsonl
+risultati/chunking/contextual*/campione.txt
+
+# Pacchetto per Colab
+colab/
+
+# risposte dei modelli
+risultati/generazione*/*/risposte.jsonl
+
+
+tests/
+plan/
+pytest.ini

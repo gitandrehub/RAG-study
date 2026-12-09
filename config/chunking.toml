@@ -1,0 +1,68 @@
+# Parametri del piano 01 (confronto di tecniche di chunking).
+# Cambiare un valore qui, non nel codice, così ogni run resta riproducibile.
+
+[corpus]
+radice = "data/corpus"
+pattern = "**/*.md"
+
+[tokenizer]
+# Riferimento unico per contare i token e per il late chunking.
+nome = "jinaai/jina-embeddings-v2-small-en"
+
+[fixed]
+dimensione = 500
+overlap = 50  # 10% di 500
+
+# Piano 04: finestre più piccole, così chunk + contesto (50-70 token) stanno nei 512 di DPR e ColBERT
+[fixed_450]
+dimensione = 450
+overlap = 45  # 10% di 450
+
+# Base di contextual_400: 400 token + contesto (max 103 token BERT) stanno nei 512 di ColBERT e DPR
+[fixed_400]
+dimensione = 400
+overlap = 40  # 10% di 400
+
+# Finestre più piccole ancora, per vedere l'effetto della dimensione
+[fixed_300]
+dimensione = 300
+overlap = 30  # 10% di 300
+
+# Chunk piccoli per il late chunking come nel paper (scripts/retrieval/esegui_jina_dense.py):
+# stessi confini del late a 256 e 128 token
+[fixed_256]
+dimensione = 256
+overlap = 26  # 10% di 256
+
+[fixed_128]
+dimensione = 128
+overlap = 13  # 10% di 128
+
+[semantic]
+percentile = 95.0
+
+[semantic.modelli.minilm]
+tipo = "sentence-transformers"
+nome = "sentence-transformers/all-MiniLM-L6-v2"
+prefisso = ""
+
+[semantic.modelli.e5]
+tipo = "sentence-transformers"
+nome = "intfloat/multilingual-e5-small"
+prefisso = "query: "  # compiti simmetrici, dalla model card
+
+[semantic.modelli.sent2vec]
+tipo = "sent2vec"
+percorso = ""  # da decidere nel task 5
+
+[late]
+nome = "jinaai/jina-embeddings-v2-small-en"
+l_max = 8192
+overlap = 512
+
+[giudice]
+# Modello neutrale per la coerenza: nessuno dei tre del semantic.
+nome = "jinaai/jina-embeddings-v2-small-en"
+
+[uscita]
+cartella = "risultati/chunking"

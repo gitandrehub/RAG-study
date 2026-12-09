@@ -1,0 +1,17 @@
+{
+  "modello": "bge_reranker_v2_m3",
+  "partenza_candidati": 30,
+  "n_domande": 75,
+  "tempo_caricamento_s": 10.8,
+  "ms_per_domanda": 932.2,
+  "picco_gpu_mb": 1366,
+  "troncati": 0,
+  "coppie": 2250,
+  "repo": "BAAI/bge-reranker-v2-m3",
+  "tipo": "seqcls",
+  "dtype": "fp16",
+  "max_token": 1024,
+  "dispositivo": "cuda (Tesla T4)",
+  "partenza": "contextual__ibrido_somma",
+  "chunking": "contextual"
+}

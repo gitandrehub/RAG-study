@@ -1,0 +1,8 @@
+Punteggi di nemotron dei primi 5 chunk (risultati/reranking/nemotron_rerank_1b/ranking.jsonl, 75 domande)
+rilevanti      n= 106  min= -13.219  p5=  -7.023  mediana=   5.021  max=  27.312
+non rilevanti  n= 269  min= -17.438  p5= -14.375  mediana=  -2.326  max=  22.609
+domande senza chunk rilevanti tra i primi 5: 2
+
+soglia (min dei rilevanti, per difetto al decimo): -13.3
+chunk non rilevanti tolti dal filtro: 19 su 269
+domande che ricevono meno di 5 chunk: 10; senza nessun chunk: 0

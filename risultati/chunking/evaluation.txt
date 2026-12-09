@@ -1,0 +1,136 @@
+VALUTAZIONE DEL CHUNKING - piano 01
+===================================
+
+Corpus: 78 documenti .md
+Token contati con il tokenizer di jinaai/jina-embeddings-v2-small-en
+fixed: 500 token, overlap 50
+fixed_450 / fixed_400 / fixed_300 / fixed_256 / fixed_128: stesso chunker, overlap 10%
+late_256 / late_128: confini di fixed_256 / fixed_128, frasi con embedding late (come il late a 500)
+contextual: confini di fixed_450; token e coerenza sul testo indicizzato (contesto dell'LLM + chunk)
+semantic: taglio dove la distanza tra frasi vicine supera il percentile 95.0 del documento
+late: confini del fixed, embedding con jinaai/jina-embeddings-v2-small-en (l_max 8192, overlap 512)
+
+1. NUMERO DI CHUNK E TOKEN PER CHUNK
+--------------------------------------------------------------------------------
+Metodo           Chunk  min   p5  p25  mediana  p75   p95    max  media  dev.std
+--------------------------------------------------------------------------------
+fixed             3349   55  500  500      500  500   500    500    495       40
+fixed_450         3720   51  450  450      450  450   450    450    446       36
+fixed_400         4184   41  400  400      400  400   400    400    396       31
+fixed_300         5560   36  300  300      300  300   300    300    298       18
+fixed_256         6524   31  256  256      256  256   256    256    255       15
+fixed_128        13015   15  128  128      128  128   128    128    128        5
+semantic_minilm   3536    1    6   59      217  541  1568  12987    422      616
+semantic_e5       3503    1    5   48      185  516  1646  15455    426      741
+late              3349   55  500  500      500  500   500    500    495       40
+late_256          6524   31  256  256      256  256   256    256    255       15
+late_128         13015   15  128  128      128  128   128    128    128        5
+contextual        3720  112  498  506      511  517   526    553    508       37
+--------------------------------------------------------------------------------
+
+2. TEMPI DI CHUNKING (CPU, caricamento del modello compreso)
+-------------------------------------------------------------
+Metodo           tempo totale (s)  tempo medio per chunk (ms)
+-------------------------------------------------------------
+fixed                         3.5                         1.0
+fixed_450                     3.6                         1.0
+fixed_400                     3.2                         0.8
+fixed_300                     3.7                         0.7
+fixed_256                     3.5                         0.5
+fixed_128                     3.4                         0.3
+semantic_minilm             302.4                        85.5
+semantic_e5                 603.9                       172.4
+late                       1332.9                       398.0
+late_256                        –                           –
+late_128                        –                           –
+contextual                      –                           –
+-------------------------------------------------------------
+
+3. SIMILARITA' DEL CHUNK (coerenza: coseno medio tra le coppie di frasi del chunk)
+---------------------------------------------------------------------
+Metodo           media  mediana  chunk con < 2 frasi (non valutabili)
+---------------------------------------------------------------------
+fixed            0.764    0.757                                    72
+fixed_450        0.766    0.758                                    79
+fixed_400        0.768    0.760                                   115
+fixed_300        0.771    0.763                                   214
+fixed_256        0.774    0.765                                   301
+fixed_128        0.782    0.771                                  1913
+semantic_minilm  0.763    0.757                                   468
+semantic_e5      0.770    0.758                                   630
+late             0.917    0.918                                    72
+late_256         0.940    0.941                                   301
+late_128         0.956    0.959                                  1913
+contextual       0.763    0.759                                    20
+---------------------------------------------------------------------
+
+4. FRASI INTERROTTE (confine del chunk che cade a meta' di una frase)
+----------------------------------------------------------------------
+Metodo           chunk con confine interrotto  % chunk  frasi tagliate
+----------------------------------------------------------------------
+fixed                                    3336     99.6            5740
+fixed_450                                3699     99.4            6362
+fixed_400                                4165     99.5            6991
+fixed_300                                5539     99.6            8952
+fixed_256                                6497     99.6           10273
+fixed_128                               12965     99.6           17438
+semantic_minilm                             0      0.0               0
+semantic_e5                                 0      0.0               0
+late                                     3336     99.6            5740
+late_256                                 6497     99.6           10273
+late_128                                12965     99.6           17438
+contextual                               3699     99.4            6362
+----------------------------------------------------------------------
+
+5. PARTI DUPLICATE
+--------------------------------------------------------------------------------------------------
+Metodo           chunk identici (copie)  % caratteri in piu' chunk  % frasi ripetute (>= 5 parole)
+--------------------------------------------------------------------------------------------------
+fixed                                 3                        9.8                            17.6
+fixed_450                             4                        9.9                            17.5
+fixed_400                            10                        9.9                            17.1
+fixed_300                            18                        9.8                            16.4
+fixed_256                            23                       10.1                            15.9
+fixed_128                           107                       10.0                            14.1
+semantic_minilm                     112                        0.0                            12.6
+semantic_e5                         221                        0.0                            12.6
+late                                  3                        9.8                            17.6
+late_256                             23                       10.1                            15.9
+late_128                            107                       10.0                            14.1
+contextual                            4                        9.9                            17.5
+--------------------------------------------------------------------------------------------------
+
+6. CHUNK VUOTI
+--------------------------------------------------------------------------------------------------
+Metodo           vuoti (solo spazi)  senza contenuto (niente lettere/numeri, tag immagine esclusi)
+--------------------------------------------------------------------------------------------------
+fixed                             0                                                             25
+fixed_450                         0                                                             24
+fixed_400                         0                                                             33
+fixed_300                         0                                                             55
+fixed_256                         0                                                             70
+fixed_128                         0                                                            213
+semantic_minilm                   0                                                             40
+semantic_e5                       0                                                              4
+late                              0                                                             25
+late_256                          0                                                             70
+late_128                          0                                                            213
+contextual                        0                                                             24
+--------------------------------------------------------------------------------------------------
+
+NOTE
+- La similarita' e' calcolata con un giudice unico e neutrale: jinaai/jina-embeddings-v2-small-en.
+  fixed e semantic: ogni frase codificata da sola. late: frasi codificate dentro il documento intero.
+  La similarita' del late e' alta per costruzione (contesto condiviso): non e' confrontabile alla pari.
+- late ha gli stessi confini di fixed (late_256 e late_128 di fixed_256 e fixed_128): le tabelle 1, 4, 5 e 6
+  coincidono per costruzione. Il tempo di late_256 e late_128 non c'e': i loro embedding sono stati calcolati su GPU.
+- Il tempo del late comprende quello del fixed (i confini vengono da li') e la codifica dei documenti interi.
+- I tempi sono di una sola run, sulla stessa macchina, mentre altri processi leggeri potevano essere attivi.
+- Nel semantic le frasi interrotte valgono 0 per costruzione (controllo di correttezza).
+- La similarita' usa solo le frasi interamente dentro il chunk; per contextual anche le frasi del contesto.
+- contextual ha gli stessi confini di fixed_450: le tabelle 4, 5 e 6 coincidono per costruzione.
+- Le frasi ripetute includono le descrizioni delle immagini che Datalab scrive due volte e i loghi delle slide.
+- Metodi non valutati (chunk non prodotti): semantic_sent2vec.
+- Effetto sul retrieval: risultati/retrieval/ablation.txt. Il late è confrontato con il fixed in due modi: adattato a
+  DPR e ColBERT (sezioni 1-3, late ≈ fixed) e come nel paper, con jina-v2 come retriever a 500 / 256 / 128 token
+  (sezione 4: late meglio del naive solo a 500 token).

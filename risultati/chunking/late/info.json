@@ -1,0 +1,13 @@
+{
+  "tecnica": "late",
+  "n_documenti": 78,
+  "parametri": {
+    "nome": "jinaai/jina-embeddings-v2-small-en",
+    "l_max": 8192,
+    "overlap": 512,
+    "confini": "fixed"
+  },
+  "durata_s": 1329.4,
+  "n_chunk": 3349,
+  "picco_memoria_mb": 9186
+}

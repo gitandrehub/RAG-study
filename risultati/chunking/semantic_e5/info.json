@@ -1,0 +1,13 @@
+{
+  "tecnica": "semantic_e5",
+  "n_documenti": 78,
+  "parametri": {
+    "percentile": 95.0,
+    "tipo": "sentence-transformers",
+    "nome": "intfloat/multilingual-e5-small",
+    "prefisso": "query: "
+  },
+  "durata_s": 603.9,
+  "n_chunk": 3503,
+  "picco_memoria_mb": 1759
+}

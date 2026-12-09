@@ -1,0 +1,17 @@
+{
+  "modello": "qwen3_reranker_4b",
+  "partenza_candidati": 30,
+  "n_domande": 75,
+  "tempo_caricamento_s": 37.5,
+  "ms_per_domanda": 12119.5,
+  "picco_gpu_mb": 12422,
+  "troncati": 0,
+  "coppie": 2250,
+  "repo": "Qwen/Qwen3-Reranker-4B",
+  "tipo": "qwen3",
+  "dtype": "fp16",
+  "max_token": 1024,
+  "dispositivo": "cuda (Tesla T4)",
+  "partenza": "contextual__ibrido_somma",
+  "chunking": "contextual"
+}

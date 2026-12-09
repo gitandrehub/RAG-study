@@ -1,0 +1,13 @@
+# Late chunking come nel paper (Günther et al., 2409.04701): retrieval denso con
+# jina-embeddings-v2-small-en, naive contro late, a tre dimensioni di chunk.
+# Script: scripts/retrieval/esegui_jina_dense.py (su Colab con GPU).
+
+modello = "jinaai/jina-embeddings-v2-small-en"
+dimensioni = [500, 256, 128]   # token del tokenizer jina; 500 = il fixed del piano 01
+overlap = 0.1                  # 10% come il fixed del piano 01 (il paper usa chunk senza overlap e
+                               # riporta che l'overlap non cambia i risultati, appendice A.2)
+l_max = 8192                   # contesto di jina-v2; oltre si usa il long late chunking
+overlap_late = 512             # token di contesto ripetuti tra macro-finestre (Algoritmo 2)
+k = 5
+top_salvati = 100
+uscita = "risultati/jina_dense"

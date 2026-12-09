@@ -1,0 +1,12 @@
+{
+  "chunking": "fixed_450",
+  "retriever": "ibrido",
+  "fonti": [
+    "fixed_450__bm25",
+    "fixed_450__colbert"
+  ],
+  "k_rrf": 60,
+  "top_salvati": 100,
+  "n_domande": 75,
+  "n_chunk": 3720
+}

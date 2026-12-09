@@ -1,0 +1,29 @@
+{
+  "modello": "qwen38_27b",
+  "id": "qwen/qwen3.8-27b",
+  "gruppo": "locale",
+  "ranking": "risultati/reranking/nemotron_rerank_1b/ranking.jsonl",
+  "chunking": "contextual",
+  "k": 5,
+  "soglia": -13.3,
+  "temperature": 0,
+  "max_tokens": 8000,
+  "riepilogo": {
+    "domande": 75,
+    "astenuti": 2,
+    "non_chiamati": 0,
+    "errori": 0,
+    "risposte_senza_citazioni": 0,
+    "costo": 0.093019,
+    "senza_costo": 0,
+    "latenza_p50_s": 1.71,
+    "latenza_p95_s": 10.36,
+    "prompt_tokens_medi": 2424.4,
+    "completion_tokens_medi": 558.5,
+    "reasoning_tokens_medi": 478.6,
+    "fatte_ora": 72,
+    "spesa_ora": 0.090652,
+    "fermato_per_budget": false,
+    "durata_s": 55.5
+  }
+}

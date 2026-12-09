@@ -1,0 +1,7 @@
+Generazione RAG rigorosa — k = 5, soglia = -13.3, limite risposta = 90 token, ranking risultati/reranking/nemotron_rerank_1b/ranking.jsonl
+
+modello | gruppo | domande | astenuti | non_chiamati | errori | risposte_senza_citazioni | costo | latenza_p50_s | latenza_p95_s | prompt_tokens_medi | completion_tokens_medi | reasoning_tokens_medi
+deepseek_v41_flash | grande | 75 | 1 | 0 | 0 | 0 | 0.02587 | 1.78 | 5.09 | 2263.7 | 217.3 | 153.5
+kimi_k3 | grande | 75 | 1 | 0 | 0 | 0 | 0.493152 | 2.1 | 4.24 | 2330.0 | 243.3 | 157.3
+inkling_2_mini | locale | 75 | 0 | 0 | 0 | 0 | 0.030175 | 3.55 | 10.05 | 2523.8 | 673.8 | 586.0
+qwen38_27b | locale | 75 | 1 | 0 | 0 | 0 | 0.106654 | 3.05 | 9.21 | 2439.4 | 653.5 | 584.9

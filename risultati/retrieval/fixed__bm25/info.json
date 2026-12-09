@@ -1,0 +1,17 @@
+{
+  "chunking": "fixed",
+  "retriever": "bm25",
+  "n_chunk": 3349,
+  "n_domande": 75,
+  "late": false,
+  "parametri": {
+    "k1": 1.5,
+    "b": 0.75
+  },
+  "tempo_caricamento_s": 0.0,
+  "tempo_indicizzazione_s": 4.3,
+  "tempo_medio_query_ms": 8.7,
+  "chunk_troncati": 0,
+  "quota_troncati": 0.0,
+  "picco_memoria_mb": 203
+}

@@ -1,0 +1,8 @@
+{
+  "ms_marco_minilm_l12": "ok",
+  "bge_reranker_v2_m3": "ok",
+  "jina_reranker_v3": "ok",
+  "nemotron_rerank_1b": "ok",
+  "qwen3_reranker_4b": "ok",
+  "amazon_rerank_v1": "ok"
+}

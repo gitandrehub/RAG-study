@@ -1,0 +1,30 @@
+{
+  "modello": "kimi_k3",
+  "id": "moonshotai/kimi-k3",
+  "gruppo": "grande",
+  "ranking": "risultati/reranking/nemotron_top5_control/ranking.jsonl",
+  "chunking": "contextual",
+  "k": 5,
+  "soglia": null,
+  "temperature": 0,
+  "max_tokens": 8000,
+  "max_token_risposta": 90,
+  "riepilogo": {
+    "domande": 75,
+    "astenuti": 2,
+    "non_chiamati": 0,
+    "errori": 0,
+    "risposte_senza_citazioni": 0,
+    "costo": 0.522965,
+    "senza_costo": 0,
+    "latenza_p50_s": 2.47,
+    "latenza_p95_s": 5.04,
+    "prompt_tokens_medi": 2440.5,
+    "completion_tokens_medi": 255.1,
+    "reasoning_tokens_medi": 167.5,
+    "fatte_ora": 75,
+    "spesa_ora": 0.522965,
+    "fermato_per_budget": false,
+    "durata_s": 52.4
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "modello": "amazon_rerank_v1",
+  "partenza_candidati": 30,
+  "n_domande": 75,
+  "tempo_caricamento_s": 0.1,
+  "ms_per_domanda": 1083.9,
+  "picco_gpu_mb": null,
+  "troncati": null,
+  "coppie": 2250,
+  "repo": "amazon/rerank-v1 (OpenRouter)",
+  "tipo": "openrouter",
+  "dtype": "—",
+  "max_token": 512,
+  "dispositivo": "api OpenRouter (amazon/rerank-v1)",
+  "partenza": "contextual__ibrido_somma",
+  "chunking": "contextual",
+  "costo_usd": 0.075,
+  "richieste": 75,
+  "fornitore": "Amazon Bedrock"
+}

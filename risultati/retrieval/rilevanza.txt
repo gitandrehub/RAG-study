@@ -1,0 +1,20 @@
+CHUNK RILEVANTI PER DOMANDA (soglia 0.5)
+
+fixed: 3349 chunk | rilevanti per domanda min 1, media 1.99, max 11
+  evidenze senza chunk rilevanti: 0 []
+  domande non trovabili: 0 []
+late: 3349 chunk | rilevanti per domanda min 1, media 1.99, max 11
+  evidenze senza chunk rilevanti: 0 []
+  domande non trovabili: 0 []
+semantic_minilm: 3536 chunk | rilevanti per domanda min 1, media 1.79, max 8
+  evidenze senza chunk rilevanti: 0 []
+  domande non trovabili: 0 []
+fixed_450: 3720 chunk | rilevanti per domanda min 1, media 1.92, max 10
+  evidenze senza chunk rilevanti: 0 []
+  domande non trovabili: 0 []
+contextual: 3720 chunk | rilevanti per domanda min 1, media 1.92, max 10
+  evidenze senza chunk rilevanti: 0 []
+  domande non trovabili: 0 []
+fixed_300: 5560 chunk | rilevanti per domanda min 1, media 2.00, max 11
+  evidenze senza chunk rilevanti: 0 []
+  domande non trovabili: 0 []

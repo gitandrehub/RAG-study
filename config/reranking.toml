@@ -1,0 +1,67 @@
+# Piano 06 — reranking dei candidati dell'ibrido.
+
+# ranking di partenza: risultati/retrieval/<partenza>/ranking.jsonl (deve essere del chunking `chunking`)
+partenza = "contextual__ibrido_somma"
+chunking = "contextual"
+candidati = 30                      # primi N riordinati; dal 31° in giù resta l'ordine dell'ibrido
+k = [3, 5, 10]                      # profondità delle metriche
+max_token = 1024                    # coppia domanda + testo (chunk contextual: al massimo ~560 token BERT)
+lotto = 16
+uscita = "risultati/reranking"
+# ordine di esecuzione su Colab (dal più piccolo al più grande)
+modelli = ["ms_marco_minilm_l12", "bge_reranker_v2_m3", "jina_reranker_v3", "nemotron_rerank_1b", "qwen3_reranker_4b", "amazon_rerank_v1"]
+
+[reranker.ms_marco_minilm_l12]
+tipo = "seqcls"
+repo = "cross-encoder/ms-marco-MiniLM-L12-v2"
+formato = "coppia"
+max_token = 512                     # 512 posizioni: la coda dei chunk più lunghi viene tagliata
+dtype = "fp32"
+
+[reranker.bge_reranker_v2_m3]
+tipo = "seqcls"
+repo = "BAAI/bge-reranker-v2-m3"
+formato = "coppia"
+dtype = "fp16"
+
+[reranker.nemotron_rerank_1b]
+tipo = "seqcls"
+repo = "nvidia/llama-nemotron-rerank-1b-v2"
+formato = "nemotron"                # "question:{q} \n \n passage:{p}"
+trust_remote_code = true
+padding_sinistra = true
+dtype = "fp16"
+
+[reranker.jina_reranker_v3]
+tipo = "jina"                       # listwise, metodo rerank del codice del modello; licenza CC BY-NC 4.0
+repo = "jinaai/jina-reranker-v3"
+dtype = "fp16"
+
+[reranker.qwen3_reranker_4b]
+tipo = "qwen3"
+repo = "Qwen/Qwen3-Reranker-4B"
+# istruzione predefinita della pagina del modello, non scelta sulle domande di valutazione
+istruzione = "Given a web search query, retrieve relevant passages that answer the query"
+dtype = "fp16"
+lotto = 8
+
+[reranker.amazon_rerank_v1]
+tipo = "openrouter"                 # via API (OpenRouter -> Amazon Bedrock), 0,001 $ a richiesta; gira anche senza GPU
+modello = "amazon/rerank-v1"
+repo = "amazon/rerank-v1 (OpenRouter)"
+max_token = 512                     # contesto dichiarato da OpenRouter; il troncamento lo fa il fornitore
+
+# Piano 10 — nemotron sugli stessi 5 chunk dell'ibrido (solo l'ordine cambia).
+# varianti: <cartella in risultati/reranking> = numero di candidati riordinati
+[varianti]
+nemotron_top5_control = 5
+
+# effetto sulla generazione: stesso modello e prompt (piano 08, 90 token, k = 5, soglia spenta tranne
+# nemotron_rerank_1b, piano 08), un giro per ranking; [etichetta, cartella con similarita.json]
+[generazione]
+modello = "inkling_2_mini"
+giri = [
+    ["ibrido somma (senza reranker)", "risultati/generazione_90_ibrido"],
+    ["nemotron_top5_control", "risultati/confronto_inkling/nemotron_top5"],
+    ["nemotron_rerank_1b", "risultati/generazione_90"],
+]

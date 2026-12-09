@@ -1,0 +1,7 @@
+Generazione RAG rigorosa — k = 5, soglia = None, limite risposta = 90 token, ranking risultati/retrieval/contextual__ibrido_somma/ranking.jsonl
+
+modello | gruppo | domande | astenuti | non_chiamati | errori | risposte_senza_citazioni | costo | latenza_p50_s | latenza_p95_s | prompt_tokens_medi | completion_tokens_medi | reasoning_tokens_medi
+deepseek_v41_flash | grande | 75 | 4 | 0 | 0 | 0 | 0.026137 | 1.46 | 2.72 | 2376.3 | 219.5 | 159.8
+kimi_k3 | grande | 75 | 2 | 0 | 0 | 0 | 0.511465 | 1.88 | 8.76 | 2440.3 | 243.1 | 158.6
+inkling_2_mini | locale | 75 | 2 | 0 | 0 | 0 | 0.026757 | 2.53 | 10.5 | 2643.6 | 683.6 | 615.8
+qwen38_27b | locale | 75 | 5 | 0 | 0 | 0 | 0.113354 | 2.32 | 7.54 | 2558.0 | 670.4 | 606.1

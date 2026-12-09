@@ -1,0 +1,17 @@
+{
+  "modello": "nemotron_rerank_1b",
+  "partenza_candidati": 30,
+  "n_domande": 75,
+  "tempo_caricamento_s": 12.0,
+  "ms_per_domanda": 2415.0,
+  "picco_gpu_mb": 3214,
+  "troncati": 0,
+  "coppie": 2250,
+  "repo": "nvidia/llama-nemotron-rerank-1b-v2",
+  "tipo": "seqcls",
+  "dtype": "fp16",
+  "max_token": 1024,
+  "dispositivo": "cuda (Tesla T4)",
+  "partenza": "contextual__ibrido_somma",
+  "chunking": "contextual"
+}

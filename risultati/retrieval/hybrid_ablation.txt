@@ -1,0 +1,742 @@
+ABLATION STUDY — RETRIEVAL IBRIDO SUL CONTEXTUAL
+
+Domande: 75 (specifica 40, sparsa 20, generale_lunga 8, generale_breve 7). k = 5.
+Chunk rilevante: contiene almeno il 50% dei caratteri di un'evidenza, oppure almeno il 50% del chunk è evidenza.
+hit@5 = quota delle evidenze della domanda con almeno un chunk rilevante nei primi 5; failed@5 = 1 - hit@5.
+nDCG@5 e MRR@5 con rilevanza binaria dei chunk (rilevante per almeno un'evidenza della domanda).
+Valori: media ± deviazione standard di popolazione sulle domande.
+
+====================================================================================================
+1. RIEPILOGO PER COMBINAZIONE (tutte le domande)
+====================================================================================================
+
+chunking × retriever          |         hit@5 |      failed@5 |        nDCG@5 |         MRR@5 | troncati | indicizz. (s) | ms/query
+------------------------------+---------------+---------------+---------------+---------------+----------+---------------+---------
+contextual × bm25             | 0.788 ± 0.345 | 0.212 ± 0.345 | 0.676 ± 0.337 | 0.708 ± 0.369 |     0.0% |           1.6 |     10.6
+contextual × colbert          | 0.765 ± 0.361 | 0.235 ± 0.361 | 0.711 ± 0.351 | 0.754 ± 0.370 |    58.5% |          37.5 |     25.0
+contextual × ibrido RRF       | 0.780 ± 0.365 | 0.220 ± 0.365 | 0.710 ± 0.347 | 0.744 ± 0.363 |        — |             — |        —
+contextual × ibrido score (z) | 0.788 ± 0.346 | 0.212 ± 0.346 | 0.721 ± 0.335 | 0.766 ± 0.352 |        — |             — |        —
+contextual × ibrido somma (z) | 0.798 ± 0.339 | 0.202 ± 0.339 | 0.733 ± 0.330 | 0.774 ± 0.348 |        — |             — |        —
+
+====================================================================================================
+2. RIEPILOGO PER CATEGORIA (media ± deviazione standard)
+====================================================================================================
+
+--- hit@5 ---
+chunking × retriever          | specifica (n=40) | sparsa (n=20) | generale_lunga (n=8) | generale_breve (n=7)
+------------------------------+------------------+---------------+----------------------+---------------------
+contextual × bm25             |    0.838 ± 0.343 | 0.672 ± 0.328 |        0.958 ± 0.110 |        0.639 ± 0.423
+contextual × colbert          |    0.821 ± 0.350 | 0.559 ± 0.382 |        1.000 ± 0.000 |        0.762 ± 0.280
+contextual × ibrido RRF       |    0.846 ± 0.344 | 0.591 ± 0.383 |        1.000 ± 0.000 |        0.689 ± 0.376
+contextual × ibrido score (z) |    0.850 ± 0.339 | 0.599 ± 0.349 |        1.000 ± 0.000 |        0.733 ± 0.313
+contextual × ibrido somma (z) |    0.858 ± 0.322 | 0.624 ± 0.359 |        1.000 ± 0.000 |        0.719 ± 0.334
+
+--- failed@5 ---
+chunking × retriever          | specifica (n=40) | sparsa (n=20) | generale_lunga (n=8) | generale_breve (n=7)
+------------------------------+------------------+---------------+----------------------+---------------------
+contextual × bm25             |    0.163 ± 0.343 | 0.328 ± 0.328 |        0.042 ± 0.110 |        0.361 ± 0.423
+contextual × colbert          |    0.179 ± 0.350 | 0.441 ± 0.382 |        0.000 ± 0.000 |        0.238 ± 0.280
+contextual × ibrido RRF       |    0.154 ± 0.344 | 0.409 ± 0.383 |        0.000 ± 0.000 |        0.311 ± 0.376
+contextual × ibrido score (z) |    0.150 ± 0.339 | 0.401 ± 0.349 |        0.000 ± 0.000 |        0.267 ± 0.313
+contextual × ibrido somma (z) |    0.142 ± 0.322 | 0.376 ± 0.359 |        0.000 ± 0.000 |        0.281 ± 0.334
+
+--- nDCG@5 ---
+chunking × retriever          | specifica (n=40) | sparsa (n=20) | generale_lunga (n=8) | generale_breve (n=7)
+------------------------------+------------------+---------------+----------------------+---------------------
+contextual × bm25             |    0.706 ± 0.354 | 0.589 ± 0.300 |        0.807 ± 0.223 |        0.601 ± 0.370
+contextual × colbert          |    0.725 ± 0.366 | 0.542 ± 0.346 |        0.942 ± 0.122 |        0.845 ± 0.185
+contextual × ibrido RRF       |    0.741 ± 0.352 | 0.555 ± 0.344 |        0.935 ± 0.165 |        0.713 ± 0.288
+contextual × ibrido score (z) |    0.755 ± 0.358 | 0.569 ± 0.316 |        0.887 ± 0.177 |        0.771 ± 0.202
+contextual × ibrido somma (z) |    0.755 ± 0.346 | 0.585 ± 0.326 |        0.952 ± 0.121 |        0.777 ± 0.204
+
+--- MRR@5 ---
+chunking × retriever          | specifica (n=40) | sparsa (n=20) | generale_lunga (n=8) | generale_breve (n=7)
+------------------------------+------------------+---------------+----------------------+---------------------
+contextual × bm25             |    0.701 ± 0.386 | 0.710 ± 0.342 |        0.760 ± 0.316 |        0.679 ± 0.394
+contextual × colbert          |    0.720 ± 0.383 | 0.688 ± 0.410 |        0.938 ± 0.165 |        0.929 ± 0.175
+contextual × ibrido RRF       |    0.726 ± 0.376 | 0.679 ± 0.384 |        0.917 ± 0.220 |        0.833 ± 0.267
+contextual × ibrido score (z) |    0.751 ± 0.378 | 0.729 ± 0.356 |        0.854 ± 0.256 |        0.857 ± 0.226
+contextual × ibrido somma (z) |    0.745 ± 0.368 | 0.714 ± 0.372 |        0.938 ± 0.165 |        0.929 ± 0.175
+
+====================================================================================================
+3. CONFRONTI APPAIATI (stesse domande; differenza A − B, IC 95% bootstrap)
+====================================================================================================
+
+* = l'intervallo non contiene lo 0. Bootstrap percentile, 10000 ricampionamenti delle domande, seme 0.
+meglio / peggio / pari = domande in cui A è sopra, sotto o uguale a B.
+
+--- tutte le domande (n=75) ---
+A − B                               | metrica | differenza |           IC 95% | meglio | peggio | pari
+------------------------------------+---------+------------+------------------+--------+--------+-----
+ibrido somma (z) − bm25             | hit@5   |     +0.010 | [-0.015; +0.036] |      6 |      3 |   66
+ibrido somma (z) − bm25             | nDCG@5  |    +0.057* | [+0.021; +0.095] |     24 |     10 |   41
+ibrido somma (z) − bm25             | MRR@5   |    +0.067* | [+0.010; +0.127] |     17 |      7 |   51
+ibrido somma (z) − colbert          | hit@5   |     +0.033 | [+0.000; +0.075] |      5 |      2 |   68
+ibrido somma (z) − colbert          | nDCG@5  |     +0.022 | [-0.017; +0.061] |     18 |      8 |   49
+ibrido somma (z) − colbert          | MRR@5   |     +0.020 | [-0.026; +0.066] |     10 |      5 |   60
+ibrido somma (z) − ibrido RRF       | hit@5   |    +0.018* | [+0.003; +0.038] |      5 |      0 |   70
+ibrido somma (z) − ibrido RRF       | nDCG@5  |    +0.023* | [+0.007; +0.042] |     11 |      4 |   60
+ibrido somma (z) − ibrido RRF       | MRR@5   |    +0.030* | [+0.007; +0.059] |      8 |      3 |   64
+ibrido somma (z) − ibrido score (z) | hit@5   |     +0.010 | [-0.003; +0.028] |      2 |      1 |   72
+ibrido somma (z) − ibrido score (z) | nDCG@5  |     +0.012 | [-0.012; +0.038] |     15 |      9 |   51
+ibrido somma (z) − ibrido score (z) | MRR@5   |     +0.008 | [-0.034; +0.052] |      9 |      7 |   59
+ibrido score (z) − bm25             | hit@5   |     +0.001 | [-0.028; +0.028] |      5 |      4 |   66
+ibrido score (z) − bm25             | nDCG@5  |    +0.045* | [+0.008; +0.083] |     18 |      8 |   49
+ibrido score (z) − bm25             | MRR@5   |    +0.058* | [+0.011; +0.111] |     10 |      6 |   59
+ibrido score (z) − colbert          | hit@5   |     +0.024 | [-0.008; +0.064] |      4 |      3 |   68
+ibrido score (z) − colbert          | nDCG@5  |     +0.010 | [-0.030; +0.051] |     15 |     13 |   47
+ibrido score (z) − colbert          | MRR@5   |     +0.012 | [-0.043; +0.067] |     10 |     10 |   55
+ibrido score (z) − ibrido RRF       | hit@5   |     +0.009 | [-0.016; +0.033] |      5 |      2 |   68
+ibrido score (z) − ibrido RRF       | nDCG@5  |     +0.011 | [-0.020; +0.042] |     14 |     13 |   48
+ibrido score (z) − ibrido RRF       | MRR@5   |     +0.022 | [-0.028; +0.073] |     11 |      8 |   56
+ibrido RRF − bm25                   | hit@5   |     -0.008 | [-0.039; +0.022] |      5 |      6 |   64
+ibrido RRF − bm25                   | nDCG@5  |     +0.034 | [-0.002; +0.071] |     20 |     12 |   43
+ibrido RRF − bm25                   | MRR@5   |     +0.036 | [-0.019; +0.094] |     15 |      9 |   51
+ibrido RRF − colbert                | hit@5   |     +0.015 | [-0.019; +0.055] |      4 |      4 |   67
+ibrido RRF − colbert                | nDCG@5  |     -0.001 | [-0.043; +0.039] |     18 |     13 |   44
+ibrido RRF − colbert                | MRR@5   |     -0.010 | [-0.058; +0.036] |     10 |     10 |   55
+bm25 − colbert                      | hit@5   |     +0.023 | [-0.017; +0.068] |      7 |      6 |   62
+bm25 − colbert                      | nDCG@5  |     -0.035 | [-0.095; +0.023] |     19 |     23 |   33
+bm25 − colbert                      | MRR@5   |     -0.046 | [-0.125; +0.031] |     14 |     17 |   44
+
+--- specifica (n=40) ---
+A − B                               | metrica | differenza |           IC 95% | meglio | peggio | pari
+------------------------------------+---------+------------+------------------+--------+--------+-----
+ibrido somma (z) − bm25             | hit@5   |     +0.021 | [+0.000; +0.054] |      2 |      0 |   38
+ibrido somma (z) − bm25             | nDCG@5  |    +0.049* | [+0.014; +0.090] |     10 |      2 |   28
+ibrido somma (z) − bm25             | MRR@5   |     +0.044 | [-0.010; +0.103] |      7 |      3 |   30
+ibrido somma (z) − colbert          | hit@5   |     +0.037 | [+0.000; +0.100] |      2 |      0 |   38
+ibrido somma (z) − colbert          | nDCG@5  |     +0.030 | [-0.031; +0.091] |      8 |      4 |   28
+ibrido somma (z) − colbert          | MRR@5   |     +0.025 | [-0.053; +0.102] |      6 |      4 |   30
+ibrido somma (z) − ibrido RRF       | hit@5   |     +0.013 | [+0.000; +0.037] |      1 |      0 |   39
+ibrido somma (z) − ibrido RRF       | nDCG@5  |     +0.014 | [-0.003; +0.038] |      5 |      2 |   33
+ibrido somma (z) − ibrido RRF       | MRR@5   |     +0.019 | [-0.004; +0.051] |      4 |      2 |   34
+ibrido somma (z) − ibrido score (z) | hit@5   |     +0.008 | [+0.000; +0.025] |      1 |      0 |   39
+ibrido somma (z) − ibrido score (z) | nDCG@5  |     +0.000 | [-0.033; +0.035] |      4 |      4 |   32
+ibrido somma (z) − ibrido score (z) | MRR@5   |     -0.006 | [-0.055; +0.041] |      4 |      4 |   32
+ibrido score (z) − bm25             | hit@5   |     +0.013 | [+0.000; +0.037] |      1 |      0 |   39
+ibrido score (z) − bm25             | nDCG@5  |    +0.049* | [+0.011; +0.096] |      7 |      3 |   30
+ibrido score (z) − bm25             | MRR@5   |    +0.050* | [+0.003; +0.112] |      4 |      3 |   33
+ibrido score (z) − colbert          | hit@5   |     +0.029 | [-0.017; +0.092] |      2 |      1 |   37
+ibrido score (z) − colbert          | nDCG@5  |     +0.029 | [-0.029; +0.090] |      7 |      5 |   28
+ibrido score (z) − colbert          | MRR@5   |     +0.031 | [-0.042; +0.107] |      6 |      5 |   29
+ibrido score (z) − ibrido RRF       | hit@5   |     +0.004 | [-0.025; +0.037] |      1 |      1 |   38
+ibrido score (z) − ibrido RRF       | nDCG@5  |     +0.014 | [-0.026; +0.055] |      6 |      4 |   30
+ibrido score (z) − ibrido RRF       | MRR@5   |     +0.025 | [-0.031; +0.087] |      5 |      4 |   31
+ibrido RRF − bm25                   | hit@5   |     +0.008 | [-0.029; +0.046] |      2 |      1 |   37
+ibrido RRF − bm25                   | nDCG@5  |     +0.035 | [-0.008; +0.082] |      9 |      4 |   27
+ibrido RRF − bm25                   | MRR@5   |     +0.025 | [-0.043; +0.094] |      7 |      4 |   29
+ibrido RRF − colbert                | hit@5   |     +0.025 | [-0.025; +0.087] |      2 |      1 |   37
+ibrido RRF − colbert                | nDCG@5  |     +0.016 | [-0.040; +0.072] |      9 |      6 |   25
+ibrido RRF − colbert                | MRR@5   |     +0.006 | [-0.066; +0.076] |      7 |      6 |   27
+bm25 − colbert                      | hit@5   |     +0.017 | [-0.025; +0.075] |      1 |      1 |   38
+bm25 − colbert                      | nDCG@5  |     -0.019 | [-0.095; +0.054] |      9 |      9 |   22
+bm25 − colbert                      | MRR@5   |     -0.019 | [-0.119; +0.078] |      8 |      7 |   25
+
+--- sparsa (n=20) ---
+A − B                               | metrica | differenza |           IC 95% | meglio | peggio | pari
+------------------------------------+---------+------------+------------------+--------+--------+-----
+ibrido somma (z) − bm25             | hit@5   |     -0.048 | [-0.110; +0.000] |      0 |      3 |   17
+ibrido somma (z) − bm25             | nDCG@5  |     -0.004 | [-0.081; +0.073] |      6 |      8 |    6
+ibrido somma (z) − bm25             | MRR@5   |     +0.004 | [-0.123; +0.128] |      4 |      4 |   12
+ibrido somma (z) − colbert          | hit@5   |     +0.065 | [-0.010; +0.163] |      3 |      1 |   16
+ibrido somma (z) − colbert          | nDCG@5  |     +0.043 | [-0.009; +0.094] |      8 |      2 |   10
+ibrido somma (z) − colbert          | MRR@5   |     +0.027 | [-0.050; +0.102] |      4 |      1 |   15
+ibrido somma (z) − ibrido RRF       | hit@5   |     +0.033 | [+0.000; +0.083] |      2 |      0 |   18
+ibrido somma (z) − ibrido RRF       | nDCG@5  |     +0.030 | [-0.003; +0.069] |      3 |      2 |   15
+ibrido somma (z) − ibrido RRF       | MRR@5   |     +0.035 | [-0.005; +0.095] |      2 |      1 |   17
+ibrido somma (z) − ibrido score (z) | hit@5   |     +0.025 | [+0.000; +0.075] |      1 |      0 |   19
+ibrido somma (z) − ibrido score (z) | nDCG@5  |     +0.017 | [-0.038; +0.067] |      7 |      4 |    9
+ibrido somma (z) − ibrido score (z) | MRR@5   |     -0.015 | [-0.128; +0.093] |      2 |      3 |   15
+ibrido score (z) − bm25             | hit@5   |    -0.072* | [-0.148; -0.010] |      0 |      4 |   16
+ibrido score (z) − bm25             | nDCG@5  |     -0.020 | [-0.095; +0.049] |      5 |      5 |   10
+ibrido score (z) − bm25             | MRR@5   |     +0.019 | [-0.075; +0.113] |      3 |      3 |   14
+ibrido score (z) − colbert          | hit@5   |     +0.040 | [-0.020; +0.123] |      2 |      1 |   17
+ibrido score (z) − colbert          | nDCG@5  |     +0.027 | [-0.047; +0.096] |      7 |      4 |    9
+ibrido score (z) − colbert          | MRR@5   |     +0.042 | [-0.075; +0.163] |      4 |      2 |   14
+ibrido score (z) − ibrido RRF       | hit@5   |     +0.008 | [-0.058; +0.067] |      2 |      1 |   17
+ibrido score (z) − ibrido RRF       | nDCG@5  |     +0.014 | [-0.052; +0.080] |      7 |      6 |    7
+ibrido score (z) − ibrido RRF       | MRR@5   |     +0.050 | [-0.071; +0.171] |      5 |      2 |   13
+ibrido RRF − bm25                   | hit@5   |    -0.081* | [-0.152; -0.025] |      0 |      5 |   15
+ibrido RRF − bm25                   | nDCG@5  |     -0.034 | [-0.103; +0.038] |      4 |      8 |    8
+ibrido RRF − bm25                   | MRR@5   |     -0.031 | [-0.150; +0.087] |      3 |      5 |   12
+ibrido RRF − colbert                | hit@5   |     +0.032 | [-0.020; +0.100] |      2 |      1 |   17
+ibrido RRF − colbert                | nDCG@5  |     +0.013 | [-0.049; +0.076] |      7 |      4 |    9
+ibrido RRF − colbert                | MRR@5   |     -0.008 | [-0.100; +0.079] |      3 |      2 |   15
+bm25 − colbert                      | hit@5   |    +0.113* | [+0.025; +0.216] |      6 |      1 |   13
+bm25 − colbert                      | nDCG@5  |     +0.047 | [-0.065; +0.152] |     10 |      6 |    4
+bm25 − colbert                      | MRR@5   |     +0.022 | [-0.140; +0.185] |      6 |      4 |   10
+
+--- generale_lunga (n=8) ---
+A − B                               | metrica | differenza |           IC 95% | meglio | peggio | pari
+------------------------------------+---------+------------+------------------+--------+--------+-----
+ibrido somma (z) − bm25             | hit@5   |     +0.042 | [+0.000; +0.125] |      1 |      0 |    7
+ibrido somma (z) − bm25             | nDCG@5  |    +0.145* | [+0.033; +0.290] |      4 |      0 |    4
+ibrido somma (z) − bm25             | MRR@5   |    +0.177* | [+0.021; +0.385] |      3 |      0 |    5
+ibrido somma (z) − colbert          | hit@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido somma (z) − colbert          | nDCG@5  |     +0.010 | [+0.000; +0.029] |      1 |      0 |    7
+ibrido somma (z) − colbert          | MRR@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido somma (z) − ibrido RRF       | hit@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido somma (z) − ibrido RRF       | nDCG@5  |     +0.016 | [+0.000; +0.049] |      1 |      0 |    7
+ibrido somma (z) − ibrido RRF       | MRR@5   |     +0.021 | [+0.000; +0.062] |      1 |      0 |    7
+ibrido somma (z) − ibrido score (z) | hit@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido somma (z) − ibrido score (z) | nDCG@5  |    +0.064* | [+0.010; +0.142] |      3 |      0 |    5
+ibrido somma (z) − ibrido score (z) | MRR@5   |     +0.083 | [+0.000; +0.208] |      2 |      0 |    6
+ibrido score (z) − bm25             | hit@5   |     +0.042 | [+0.000; +0.125] |      1 |      0 |    7
+ibrido score (z) − bm25             | nDCG@5  |     +0.080 | [+0.000; +0.223] |      2 |      0 |    6
+ibrido score (z) − bm25             | MRR@5   |     +0.094 | [+0.000; +0.281] |      1 |      0 |    7
+ibrido score (z) − colbert          | hit@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido score (z) − colbert          | nDCG@5  |     -0.055 | [-0.131; +0.000] |      0 |      2 |    6
+ibrido score (z) − colbert          | MRR@5   |     -0.083 | [-0.208; +0.000] |      0 |      2 |    6
+ibrido score (z) − ibrido RRF       | hit@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido score (z) − ibrido RRF       | nDCG@5  |     -0.048 | [-0.125; +0.000] |      0 |      2 |    6
+ibrido score (z) − ibrido RRF       | MRR@5   |     -0.062 | [-0.188; +0.000] |      0 |      1 |    7
+ibrido RRF − bm25                   | hit@5   |     +0.042 | [+0.000; +0.125] |      1 |      0 |    7
+ibrido RRF − bm25                   | nDCG@5  |     +0.128 | [+0.000; +0.285] |      3 |      0 |    5
+ibrido RRF − bm25                   | MRR@5   |     +0.156 | [+0.000; +0.375] |      2 |      0 |    6
+ibrido RRF − colbert                | hit@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    8
+ibrido RRF − colbert                | nDCG@5  |     -0.007 | [-0.049; +0.029] |      1 |      1 |    6
+ibrido RRF − colbert                | MRR@5   |     -0.021 | [-0.062; +0.000] |      0 |      1 |    7
+bm25 − colbert                      | hit@5   |     -0.042 | [-0.125; +0.000] |      0 |      1 |    7
+bm25 − colbert                      | nDCG@5  |    -0.135* | [-0.286; -0.018] |      0 |      4 |    4
+bm25 − colbert                      | MRR@5   |    -0.177* | [-0.385; -0.021] |      0 |      3 |    5
+
+--- generale_breve (n=7) ---
+A − B                               | metrica | differenza |           IC 95% | meglio | peggio | pari
+------------------------------------+---------+------------+------------------+--------+--------+-----
+ibrido somma (z) − bm25             | hit@5   |    +0.080* | [+0.016; +0.159] |      3 |      0 |    4
+ibrido somma (z) − bm25             | nDCG@5  |    +0.176* | [+0.057; +0.305] |      4 |      0 |    3
+ibrido somma (z) − bm25             | MRR@5   |    +0.250* | [+0.036; +0.536] |      3 |      0 |    4
+ibrido somma (z) − colbert          | hit@5   |     -0.043 | [-0.129; +0.000] |      0 |      1 |    6
+ibrido somma (z) − colbert          | nDCG@5  |     -0.068 | [-0.230; +0.030] |      1 |      2 |    4
+ibrido somma (z) − colbert          | MRR@5   |     +0.000 | [+0.000; +0.000] |      0 |      0 |    7
+ibrido somma (z) − ibrido RRF       | hit@5   |     +0.030 | [+0.000; +0.062] |      2 |      0 |    5
+ibrido somma (z) − ibrido RRF       | nDCG@5  |     +0.064 | [+0.000; +0.150] |      2 |      0 |    5
+ibrido somma (z) − ibrido RRF       | MRR@5   |     +0.095 | [+0.000; +0.286] |      1 |      0 |    6
+ibrido somma (z) − ibrido score (z) | hit@5   |     -0.014 | [-0.043; +0.000] |      0 |      1 |    6
+ibrido somma (z) − ibrido score (z) | nDCG@5  |     +0.005 | [-0.063; +0.079] |      1 |      1 |    5
+ibrido somma (z) − ibrido score (z) | MRR@5   |     +0.071 | [+0.000; +0.214] |      1 |      0 |    6
+ibrido score (z) − bm25             | hit@5   |    +0.094* | [+0.016; +0.189] |      3 |      0 |    4
+ibrido score (z) − bm25             | nDCG@5  |    +0.171* | [+0.037; +0.335] |      4 |      0 |    3
+ibrido score (z) − bm25             | MRR@5   |     +0.179 | [+0.000; +0.464] |      2 |      0 |    5
+ibrido score (z) − colbert          | hit@5   |     -0.029 | [-0.086; +0.000] |      0 |      1 |    6
+ibrido score (z) − colbert          | nDCG@5  |     -0.073 | [-0.194; +0.022] |      1 |      2 |    4
+ibrido score (z) − colbert          | MRR@5   |     -0.071 | [-0.214; +0.000] |      0 |      1 |    6
+ibrido score (z) − ibrido RRF       | hit@5   |     +0.044 | [+0.000; +0.102] |      2 |      0 |    5
+ibrido score (z) − ibrido RRF       | nDCG@5  |     +0.058 | [-0.016; +0.192] |      1 |      1 |    5
+ibrido score (z) − ibrido RRF       | MRR@5   |     +0.024 | [-0.214; +0.286] |      1 |      1 |    5
+ibrido RRF − bm25                   | hit@5   |     +0.050 | [+0.000; +0.121] |      2 |      0 |    5
+ibrido RRF − bm25                   | nDCG@5  |    +0.112* | [+0.035; +0.187] |      4 |      0 |    3
+ibrido RRF − bm25                   | MRR@5   |    +0.155* | [+0.036; +0.298] |      3 |      0 |    4
+ibrido RRF − colbert                | hit@5   |     -0.073 | [-0.187; +0.000] |      0 |      2 |    5
+ibrido RRF − colbert                | nDCG@5  |     -0.132 | [-0.380; +0.022] |      1 |      2 |    4
+ibrido RRF − colbert                | MRR@5   |     -0.095 | [-0.286; +0.000] |      0 |      1 |    6
+bm25 − colbert                      | hit@5   |    -0.123* | [-0.266; -0.016] |      0 |      3 |    4
+bm25 − colbert                      | nDCG@5  |    -0.244* | [-0.510; -0.048] |      0 |      4 |    3
+bm25 − colbert                      | MRR@5   |    -0.250* | [-0.536; -0.036] |      0 |      3 |    4
+
+====================================================================================================
+4. PROVENIENZA DEI CHUNK NELLE TOP-5 IBRIDE
+====================================================================================================
+
+Per ogni chunk nei primi 5 dell'ibrido: è nei primi 5 di entrambi i retriever, solo di BM25, solo di ColBERT o di nessuno.
+Tra parentesi quanti di quei chunk sono rilevanti.
+
+--- contextual × ibrido RRF ---
+insieme        | chunk | entrambi | solo bm25 | solo colbert | nessuno
+---------------+-------+----------+-----------+--------------+--------
+tutte          |   375 | 212 (78) |    70 (4) |       67 (6) |  26 (1)
+specifica      |   200 | 119 (36) |    38 (2) |       32 (2) |  11 (0)
+sparsa         |   100 |  51 (24) |    20 (2) |       22 (1) |   7 (1)
+generale_lunga |    40 |  24 (11) |     5 (0) |        6 (1) |   5 (0)
+generale_breve |    35 |   18 (7) |     7 (0) |        7 (2) |   3 (0)
+
+--- contextual × ibrido score (z) ---
+insieme        | chunk | entrambi | solo bm25 | solo colbert | nessuno
+---------------+-------+----------+-----------+--------------+--------
+tutte          |   375 | 206 (78) |    87 (6) |       82 (8) |   0 (0)
+specifica      |   200 | 117 (36) |    44 (3) |       39 (1) |   0 (0)
+sparsa         |   100 |  49 (24) |    26 (3) |       25 (1) |   0 (0)
+generale_lunga |    40 |  23 (11) |     8 (0) |        9 (1) |   0 (0)
+generale_breve |    35 |   17 (7) |     9 (0) |        9 (5) |   0 (0)
+
+--- contextual × ibrido somma (z) ---
+insieme        | chunk | entrambi | solo bm25 | solo colbert | nessuno
+---------------+-------+----------+-----------+--------------+--------
+tutte          |   375 | 212 (78) |    80 (6) |      72 (10) |  11 (0)
+specifica      |   200 | 119 (36) |    40 (2) |       35 (3) |   6 (0)
+sparsa         |   100 |  51 (24) |    24 (4) |       22 (2) |   3 (0)
+generale_lunga |    40 |  24 (11) |     6 (0) |        8 (1) |   2 (0)
+generale_breve |    35 |   18 (7) |    10 (0) |        7 (4) |   0 (0)
+
+====================================================================================================
+5. DETTAGLIO PER COMBINAZIONE
+====================================================================================================
+
+####################################################################################################
+# contextual × bm25
+####################################################################################################
+Chunk: 3720, troncati: 0 (0.0%), caricamento modello 0.0 s, indicizzazione 1.6 s, 10.6 ms/query, picco di memoria 230 MB.
+
+id   | tipo           | evidenze | chunk ril. | hit@5 | failed@5 | nDCG@5 | MRR@5
+-----+----------------+----------+------------+-------+----------+--------+------
+S001 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S002 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S003 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S004 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S005 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S006 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S007 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S008 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S009 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S010 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S011 | specifica      |        2 |          3 | 0.500 |    0.500 |  0.235 | 0.333
+S012 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S013 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S014 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S015 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S016 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S017 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+S018 | specifica      |        1 |          2 | 1.000 |    0.000 |  0.264 | 0.250
+S019 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S020 | specifica      |        3 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S021 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S022 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+S023 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S024 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S025 | specifica      |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S026 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S027 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S028 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S029 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.387 | 0.200
+S030 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S031 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S032 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S033 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.850 | 1.000
+S034 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S035 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S036 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+S037 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S038 | specifica      |        1 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S039 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S040 | specifica      |        2 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+P001 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.264 | 0.250
+P002 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P003 | sparsa         |        5 |          5 | 0.200 |    0.800 |  0.131 | 0.200
+P004 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.850 | 1.000
+P005 | sparsa         |        3 |          4 | 0.333 |    0.667 |  0.390 | 1.000
+P006 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.387 | 0.500
+P007 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P008 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.469 | 1.000
+P009 | sparsa         |        2 |          3 | 1.000 |    0.000 |  0.531 | 0.500
+P010 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.202 | 0.250
+P011 | sparsa         |        5 |          6 | 0.400 |    0.600 |  0.723 | 1.000
+P012 | sparsa         |        4 |          3 | 1.000 |    0.000 |  0.947 | 1.000
+P013 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.651 | 0.500
+P014 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.387 | 0.500
+P015 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.693 | 0.500
+P016 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+P017 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P018 | sparsa         |        3 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P019 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.613 | 1.000
+P020 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G001 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G002 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+G003 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G004 | generale_lunga |        1 |          2 | 1.000 |    0.000 |  0.693 | 0.500
+G005 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G006 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+G007 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G008 | generale_lunga |        3 |          4 | 0.667 |    0.333 |  0.832 | 1.000
+B001 | generale_breve |        4 |          4 | 0.250 |    0.750 |  0.390 | 1.000
+B002 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B003 | generale_breve |       10 |         10 | 0.000 |    1.000 |  0.000 | 0.000
+B004 | generale_breve |        9 |         10 | 0.222 |    0.778 |  0.384 | 0.500
+B005 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B006 | generale_breve |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+B007 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+
+insieme        |  n | hit@5 media | failed@5 media | nDCG@5 media | MRR@5 media | hit@5 dev. std | failed@5 dev. std | nDCG@5 dev. std | MRR@5 dev. std
+---------------+----+-------------+----------------+--------------+-------------+----------------+-------------------+-----------------+---------------
+totale         | 75 |       0.788 |          0.212 |        0.676 |       0.708 |          0.345 |             0.345 |           0.337 |          0.369
+specifica      | 40 |       0.838 |          0.163 |        0.706 |       0.701 |          0.343 |             0.343 |           0.354 |          0.386
+sparsa         | 20 |       0.672 |          0.328 |        0.589 |       0.710 |          0.328 |             0.328 |           0.300 |          0.342
+generale_lunga |  8 |       0.958 |          0.042 |        0.807 |       0.760 |          0.110 |             0.110 |           0.223 |          0.316
+generale_breve |  7 |       0.639 |          0.361 |        0.601 |       0.679 |          0.423 |             0.423 |           0.370 |          0.394
+
+####################################################################################################
+# contextual × colbert
+####################################################################################################
+Chunk: 3720, troncati: 2175 (58.5%), caricamento modello 9.3 s, indicizzazione 37.5 s, 25.0 ms/query, picco di memoria 2318 MB.
+
+id   | tipo           | evidenze | chunk ril. | hit@5 | failed@5 | nDCG@5 | MRR@5
+-----+----------------+----------+------------+-------+----------+--------+------
+S001 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S002 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S003 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S004 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S005 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S006 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S007 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S008 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S009 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+S010 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S011 | specifica      |        2 |          3 | 0.500 |    0.500 |  0.202 | 0.250
+S012 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S013 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.693 | 0.500
+S014 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S015 | specifica      |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S016 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S017 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S018 | specifica      |        1 |          2 | 1.000 |    0.000 |  0.264 | 0.250
+S019 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S020 | specifica      |        3 |          2 | 0.333 |    0.667 |  0.237 | 0.200
+S021 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S022 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+S023 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S024 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S025 | specifica      |        1 |          2 | 1.000 |    0.000 |  0.877 | 1.000
+S026 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S027 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S028 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S029 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S030 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S031 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S032 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S033 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S034 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S035 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S036 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.387 | 0.500
+S037 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S038 | specifica      |        1 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S039 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S040 | specifica      |        2 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+P001 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P002 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P003 | sparsa         |        5 |          5 | 0.400 |    0.600 |  0.616 | 1.000
+P004 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P005 | sparsa         |        3 |          4 | 0.333 |    0.667 |  0.637 | 1.000
+P006 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+P007 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P008 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.296 | 0.500
+P009 | sparsa         |        2 |          3 | 1.000 |    0.000 |  0.765 | 1.000
+P010 | sparsa         |        3 |          3 | 0.000 |    1.000 |  0.000 | 0.000
+P011 | sparsa         |        5 |          6 | 0.200 |    0.800 |  0.470 | 1.000
+P012 | sparsa         |        4 |          3 | 0.750 |    0.250 |  0.531 | 0.500
+P013 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P014 | sparsa         |        3 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P015 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.387 | 0.500
+P016 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.264 | 0.250
+P017 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.877 | 1.000
+P018 | sparsa         |        3 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P019 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.613 | 1.000
+P020 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.850 | 1.000
+G001 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G002 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+G003 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G004 | generale_lunga |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G005 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G006 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G007 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G008 | generale_lunga |        3 |          4 | 1.000 |    0.000 |  0.905 | 1.000
+B001 | generale_breve |        4 |          4 | 0.500 |    0.500 |  0.559 | 1.000
+B002 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B003 | generale_breve |       10 |         10 | 0.500 |    0.500 |  1.000 | 1.000
+B004 | generale_breve |        9 |         10 | 0.333 |    0.667 |  0.723 | 1.000
+B005 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B006 | generale_breve |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+B007 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+
+insieme        |  n | hit@5 media | failed@5 media | nDCG@5 media | MRR@5 media | hit@5 dev. std | failed@5 dev. std | nDCG@5 dev. std | MRR@5 dev. std
+---------------+----+-------------+----------------+--------------+-------------+----------------+-------------------+-----------------+---------------
+totale         | 75 |       0.765 |          0.235 |        0.711 |       0.754 |          0.361 |             0.361 |           0.351 |          0.370
+specifica      | 40 |       0.821 |          0.179 |        0.725 |       0.720 |          0.350 |             0.350 |           0.366 |          0.383
+sparsa         | 20 |       0.559 |          0.441 |        0.542 |       0.688 |          0.382 |             0.382 |           0.346 |          0.410
+generale_lunga |  8 |       1.000 |          0.000 |        0.942 |       0.938 |          0.000 |             0.000 |           0.122 |          0.165
+generale_breve |  7 |       0.762 |          0.238 |        0.845 |       0.929 |          0.280 |             0.280 |           0.185 |          0.175
+
+####################################################################################################
+# contextual × ibrido RRF
+####################################################################################################
+Ibrido: fusione RRF (k = 60) dei ranking contextual × bm25 e contextual × colbert.
+
+id   | tipo           | evidenze | chunk ril. | hit@5 | failed@5 | nDCG@5 | MRR@5
+-----+----------------+----------+------------+-------+----------+--------+------
+S001 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S002 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S003 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S004 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S005 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S006 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S007 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S008 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S009 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S010 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S011 | specifica      |        2 |          3 | 0.000 |    1.000 |  0.000 | 0.000
+S012 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S013 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S014 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S015 | specifica      |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S016 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S017 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S018 | specifica      |        1 |          2 | 1.000 |    0.000 |  0.237 | 0.200
+S019 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S020 | specifica      |        3 |          2 | 0.333 |    0.667 |  0.307 | 0.333
+S021 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S022 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+S023 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S024 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S025 | specifica      |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S026 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S027 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S028 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S029 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S030 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S031 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S032 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S033 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.877 | 1.000
+S034 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S035 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S036 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.544 | 0.333
+S037 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S038 | specifica      |        1 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S039 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S040 | specifica      |        2 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+P001 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P002 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P003 | sparsa         |        5 |          5 | 0.200 |    0.800 |  0.345 | 0.500
+P004 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P005 | sparsa         |        3 |          4 | 0.333 |    0.667 |  0.390 | 1.000
+P006 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.387 | 0.500
+P007 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P008 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.296 | 0.500
+P009 | sparsa         |        2 |          3 | 1.000 |    0.000 |  0.704 | 1.000
+P010 | sparsa         |        3 |          3 | 0.000 |    1.000 |  0.000 | 0.000
+P011 | sparsa         |        5 |          6 | 0.200 |    0.800 |  0.553 | 1.000
+P012 | sparsa         |        4 |          3 | 0.750 |    0.250 |  0.704 | 1.000
+P013 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P014 | sparsa         |        3 |          2 | 0.333 |    0.667 |  0.264 | 0.250
+P015 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.693 | 0.500
+P016 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.307 | 0.333
+P017 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P018 | sparsa         |        3 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P019 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.613 | 1.000
+P020 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G001 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G002 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+G003 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G004 | generale_lunga |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G005 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G006 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G007 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G008 | generale_lunga |        3 |          4 | 1.000 |    0.000 |  0.983 | 1.000
+B001 | generale_breve |        4 |          4 | 0.500 |    0.500 |  0.637 | 1.000
+B002 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B003 | generale_breve |       10 |         10 | 0.100 |    0.900 |  0.170 | 0.333
+B004 | generale_breve |        9 |         10 | 0.222 |    0.778 |  0.553 | 1.000
+B005 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B006 | generale_breve |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+B007 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+
+insieme        |  n | hit@5 media | failed@5 media | nDCG@5 media | MRR@5 media | hit@5 dev. std | failed@5 dev. std | nDCG@5 dev. std | MRR@5 dev. std
+---------------+----+-------------+----------------+--------------+-------------+----------------+-------------------+-----------------+---------------
+totale         | 75 |       0.780 |          0.220 |        0.710 |       0.744 |          0.365 |             0.365 |           0.347 |          0.363
+specifica      | 40 |       0.846 |          0.154 |        0.741 |       0.726 |          0.344 |             0.344 |           0.352 |          0.376
+sparsa         | 20 |       0.591 |          0.409 |        0.555 |       0.679 |          0.383 |             0.383 |           0.344 |          0.384
+generale_lunga |  8 |       1.000 |          0.000 |        0.935 |       0.917 |          0.000 |             0.000 |           0.165 |          0.220
+generale_breve |  7 |       0.689 |          0.311 |        0.713 |       0.833 |          0.376 |             0.376 |           0.288 |          0.267
+
+####################################################################################################
+# contextual × ibrido score (z)
+####################################################################################################
+Ibrido: fusione per punteggio (z-score per domanda, massimo dei due) dei ranking contextual × bm25 e contextual × colbert.
+
+id   | tipo           | evidenze | chunk ril. | hit@5 | failed@5 | nDCG@5 | MRR@5
+-----+----------------+----------+------------+-------+----------+--------+------
+S001 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S002 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+S003 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S004 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S005 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S006 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S007 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S008 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S009 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+S010 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S011 | specifica      |        2 |          3 | 0.500 |    0.500 |  0.202 | 0.250
+S012 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S013 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S014 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S015 | specifica      |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S016 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S017 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S018 | specifica      |        1 |          2 | 1.000 |    0.000 |  0.237 | 0.200
+S019 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S020 | specifica      |        3 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S021 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S022 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+S023 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S024 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S025 | specifica      |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S026 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S027 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S028 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S029 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S030 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S031 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S032 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S033 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S034 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S035 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S036 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.850 | 1.000
+S037 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S038 | specifica      |        1 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S039 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S040 | specifica      |        2 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+P001 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P002 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P003 | sparsa         |        5 |          5 | 0.200 |    0.800 |  0.214 | 0.500
+P004 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P005 | sparsa         |        3 |          4 | 0.333 |    0.667 |  0.586 | 1.000
+P006 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+P007 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P008 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.469 | 1.000
+P009 | sparsa         |        2 |          3 | 1.000 |    0.000 |  0.531 | 0.500
+P010 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.202 | 0.250
+P011 | sparsa         |        5 |          6 | 0.200 |    0.800 |  0.509 | 1.000
+P012 | sparsa         |        4 |          3 | 0.750 |    0.250 |  0.531 | 0.500
+P013 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.877 | 1.000
+P014 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.307 | 0.333
+P015 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.387 | 0.500
+P016 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+P017 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P018 | sparsa         |        3 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P019 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.613 | 1.000
+P020 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G001 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G002 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  0.500 | 0.333
+G003 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G004 | generale_lunga |        1 |          2 | 1.000 |    0.000 |  0.693 | 0.500
+G005 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G006 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G007 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G008 | generale_lunga |        3 |          4 | 1.000 |    0.000 |  0.905 | 1.000
+B001 | generale_breve |        4 |          4 | 0.500 |    0.500 |  0.637 | 1.000
+B002 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B003 | generale_breve |       10 |         10 | 0.300 |    0.700 |  0.616 | 1.000
+B004 | generale_breve |        9 |         10 | 0.333 |    0.667 |  0.515 | 0.500
+B005 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B006 | generale_breve |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+B007 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+
+insieme        |  n | hit@5 media | failed@5 media | nDCG@5 media | MRR@5 media | hit@5 dev. std | failed@5 dev. std | nDCG@5 dev. std | MRR@5 dev. std
+---------------+----+-------------+----------------+--------------+-------------+----------------+-------------------+-----------------+---------------
+totale         | 75 |       0.788 |          0.212 |        0.721 |       0.766 |          0.346 |             0.346 |           0.335 |          0.352
+specifica      | 40 |       0.850 |          0.150 |        0.755 |       0.751 |          0.339 |             0.339 |           0.358 |          0.378
+sparsa         | 20 |       0.599 |          0.401 |        0.569 |       0.729 |          0.349 |             0.349 |           0.316 |          0.356
+generale_lunga |  8 |       1.000 |          0.000 |        0.887 |       0.854 |          0.000 |             0.000 |           0.177 |          0.256
+generale_breve |  7 |       0.733 |          0.267 |        0.771 |       0.857 |          0.313 |             0.313 |           0.202 |          0.226
+
+####################################################################################################
+# contextual × ibrido somma (z)
+####################################################################################################
+Ibrido: fusione per punteggio (z-score per domanda, somma dei due) dei ranking contextual × bm25 e contextual × colbert.
+
+id   | tipo           | evidenze | chunk ril. | hit@5 | failed@5 | nDCG@5 | MRR@5
+-----+----------------+----------+------------+-------+----------+--------+------
+S001 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S002 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S003 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S004 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S005 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S006 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S007 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S008 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S009 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+S010 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S011 | specifica      |        2 |          3 | 0.500 |    0.500 |  0.182 | 0.200
+S012 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S013 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S014 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S015 | specifica      |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S016 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S017 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S018 | specifica      |        1 |          2 | 1.000 |    0.000 |  0.264 | 0.250
+S019 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S020 | specifica      |        3 |          2 | 0.333 |    0.667 |  0.307 | 0.333
+S021 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S022 | specifica      |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+S023 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S024 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S025 | specifica      |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+S026 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S027 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S028 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S029 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.431 | 0.250
+S030 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S031 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S032 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S033 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+S034 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S035 | specifica      |        1 |          1 | 0.000 |    1.000 |  0.000 | 0.000
+S036 | specifica      |        2 |          2 | 1.000 |    0.000 |  0.624 | 0.500
+S037 | specifica      |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+S038 | specifica      |        1 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+S039 | specifica      |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+S040 | specifica      |        2 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+P001 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P002 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P003 | sparsa         |        5 |          5 | 0.200 |    0.800 |  0.345 | 0.500
+P004 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P005 | sparsa         |        3 |          4 | 0.333 |    0.667 |  0.637 | 1.000
+P006 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.613 | 1.000
+P007 | sparsa         |        2 |          2 | 0.000 |    1.000 |  0.000 | 0.000
+P008 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.296 | 0.500
+P009 | sparsa         |        2 |          3 | 1.000 |    0.000 |  0.704 | 1.000
+P010 | sparsa         |        3 |          3 | 0.333 |    0.667 |  0.202 | 0.250
+P011 | sparsa         |        5 |          6 | 0.200 |    0.800 |  0.553 | 1.000
+P012 | sparsa         |        4 |          3 | 0.750 |    0.250 |  0.704 | 1.000
+P013 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P014 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.237 | 0.200
+P015 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.651 | 0.500
+P016 | sparsa         |        2 |          2 | 0.500 |    0.500 |  0.307 | 0.333
+P017 | sparsa         |        2 |          2 | 1.000 |    0.000 |  0.920 | 1.000
+P018 | sparsa         |        3 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+P019 | sparsa         |        3 |          2 | 0.667 |    0.333 |  0.613 | 1.000
+P020 | sparsa         |        2 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G001 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G002 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+G003 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G004 | generale_lunga |        1 |          2 | 1.000 |    0.000 |  1.000 | 1.000
+G005 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G006 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G007 | generale_lunga |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+G008 | generale_lunga |        3 |          4 | 1.000 |    0.000 |  0.983 | 1.000
+B001 | generale_breve |        4 |          4 | 0.500 |    0.500 |  0.637 | 1.000
+B002 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B003 | generale_breve |       10 |         10 | 0.200 |    0.800 |  0.470 | 1.000
+B004 | generale_breve |        9 |         10 | 0.333 |    0.667 |  0.699 | 1.000
+B005 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+B006 | generale_breve |        1 |          1 | 1.000 |    0.000 |  0.631 | 0.500
+B007 | generale_breve |        1 |          1 | 1.000 |    0.000 |  1.000 | 1.000
+
+insieme        |  n | hit@5 media | failed@5 media | nDCG@5 media | MRR@5 media | hit@5 dev. std | failed@5 dev. std | nDCG@5 dev. std | MRR@5 dev. std
+---------------+----+-------------+----------------+--------------+-------------+----------------+-------------------+-----------------+---------------
+totale         | 75 |       0.798 |          0.202 |        0.733 |       0.774 |          0.339 |             0.339 |           0.330 |          0.348
+specifica      | 40 |       0.858 |          0.142 |        0.755 |       0.745 |          0.322 |             0.322 |           0.346 |          0.368
+sparsa         | 20 |       0.624 |          0.376 |        0.585 |       0.714 |          0.359 |             0.359 |           0.326 |          0.372
+generale_lunga |  8 |       1.000 |          0.000 |        0.952 |       0.938 |          0.000 |             0.000 |           0.121 |          0.165
+generale_breve |  7 |       0.719 |          0.281 |        0.777 |       0.929 |          0.334 |             0.334 |           0.204 |          0.175
+
+====================================================================================================
+NOTE
+====================================================================================================
+- Contextual: chunk di fixed_450 (450 token, overlap 45), ciascuno preceduto dal contesto generato con LLM (piano 04); la rilevanza usa gli offset del chunk.
+- BM25, ColBERT e ibrido RRF sono gli stessi ranking di risultati/retrieval/ablation.txt (contextual__bm25, contextual__colbert, contextual__ibrido); le loro medie sono state ricontrollate contro la sezione 1 di ablation.txt.
+- Ibrido RRF (piano 05): fusione RRF (Cormack et al. 2009, k = 60): punteggio = somma di 1/(k + posizione) sulle liste in cui il chunk compare, sui primi 100 chunk di ciascuna lista.
+- Ibrido score (z): per ogni domanda i punteggi dei primi 100 chunk di ciascun retriever sono normalizzati con lo z-score ((punteggio − media) / deviazione standard di popolazione dei 100); un chunk presente in entrambe le liste prende il valore più alto dei due; i chunk si ordinano per valore decrescente, a parità l'id più basso. La normalizzazione serve perché le scale sono diverse: il primo chunk vale in mediana 36,1 con BM25 e 19,7 con ColBERT.
+- Ibrido somma (z) (piano 05, task 6): stessi z-score, ma i valori delle due liste si sommano, con pesi uguali, così un chunk trovato da entrambi i retriever viene premiato. Un chunk assente dai primi 100 di una lista prende da quella lo z del 100° chunk, il più basso salvato: è un limite superiore del suo valore vero, che non si conosce. Ordine decrescente, a parità l'id più basso.
+- Un chunk fuori dai primi 5 di entrambi i retriever non può entrare nei primi 5 dell'ibrido score (ha almeno 5 chunk sopra di sé nella propria lista); nell'RRF e nell'ibrido somma sì (colonna "nessuno" della sezione 4).
+- Variante con normalizzazione min-max (il migliore vale 1, il 100° vale 0), non inclusa nelle tabelle: hit@5 0.776 ± 0.355, nDCG@5 0.685 ± 0.339, MRR@5 0.710 ± 0.363. Con min-max il primo chunk di ciascun retriever vale sempre 1, quindi i due primi si contendono il primo posto solo per l'id.
+- Gli ibridi non hanno troncati né tempi propri: ereditano i troncati di ColBERT e costano la somma dei due retriever più una fusione trascurabile.
+- ColBERT: libreria ufficiale colbert-ai, punteggio esatto con colbert_score su tutti i chunk, senza indice PLAID. Troncati: chunk oltre doc_maxlen 512 di ColBERT.

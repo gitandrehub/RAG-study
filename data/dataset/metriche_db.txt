@@ -1,0 +1,13 @@
+METRICHE DEL DATASET DI DOMANDE (dataset/domande.jsonl)
+Token contati con il tokenizer jinaai/jina-embeddings-v2-small-en, senza token speciali.
+
+Tipo           | Domande | Evidenze | Evidenze per domanda (min / media / max) | Documenti per domanda (min / max) | Token per evidenza (min / media / mediana / max)
+---------------+---------+----------+------------------------------------------+-----------------------------------+-------------------------------------------------
+specifica      |      40 |       49 |                              1 / 1.2 / 3 |                             1 / 2 |                             19 / 76.3 / 71 / 279
+sparsa         |      20 |       54 |                              2 / 2.7 / 5 |                             2 / 3 |                           10 / 34.0 / 31.5 / 101
+generale_lunga |       8 |       10 |                              1 / 1.2 / 3 |                             1 / 1 |                        127 / 305.3 / 263.5 / 749
+generale_breve |       7 |       27 |                             1 / 3.9 / 10 |                             1 / 5 |                             10 / 49.0 / 42 / 178
+---------------+---------+----------+------------------------------------------+-----------------------------------+-------------------------------------------------
+totale         |      75 |      140 |                             1 / 1.9 / 10 |                             1 / 5 |                             10 / 71.1 / 48 / 749
+
+Documenti del corpus con almeno un'evidenza: 48

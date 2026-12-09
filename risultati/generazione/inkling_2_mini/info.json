@@ -1,0 +1,29 @@
+{
+  "modello": "inkling_2_mini",
+  "id": "thinkingmachines/inkling-2-mini",
+  "gruppo": "locale",
+  "ranking": "risultati/reranking/nemotron_rerank_1b/ranking.jsonl",
+  "chunking": "contextual",
+  "k": 5,
+  "soglia": -13.3,
+  "temperature": 0,
+  "max_tokens": 8000,
+  "riepilogo": {
+    "domande": 75,
+    "astenuti": 0,
+    "non_chiamati": 0,
+    "errori": 0,
+    "risposte_senza_citazioni": 0,
+    "costo": 0.029468,
+    "senza_costo": 0,
+    "latenza_p50_s": 4.68,
+    "latenza_p95_s": 14.05,
+    "prompt_tokens_medi": 2509.8,
+    "completion_tokens_medi": 827.3,
+    "reasoning_tokens_medi": 746.1,
+    "fatte_ora": 72,
+    "spesa_ora": 0.02878,
+    "fermato_per_budget": false,
+    "durata_s": 117.7
+  }
+}

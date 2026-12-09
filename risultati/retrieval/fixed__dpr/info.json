@@ -1,0 +1,19 @@
+{
+  "chunking": "fixed",
+  "retriever": "dpr",
+  "n_chunk": 3349,
+  "n_domande": 75,
+  "late": false,
+  "parametri": {
+    "domanda": "facebook/dpr-question_encoder-single-nq-base",
+    "contesto": "facebook/dpr-ctx_encoder-single-nq-base",
+    "max_token": 512,
+    "late_overlap": 128
+  },
+  "tempo_caricamento_s": 15.0,
+  "tempo_indicizzazione_s": 1162.6,
+  "tempo_medio_query_ms": 50.4,
+  "chunk_troncati": 0,
+  "quota_troncati": 0.0,
+  "picco_memoria_mb": 1697
+}

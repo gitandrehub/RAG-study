@@ -1,0 +1,32 @@
+# Piano 07 — generazione delle risposte (RAG rigoroso).
+
+# ranking riordinato da nemotron (piano 06): per domanda chunk e punteggi
+ranking = "risultati/reranking/nemotron_rerank_1b/ranking.jsonl"
+chunking = "contextual"     # deve essere quello del ranking: l'id di un chunk è la sua posizione
+k = 5                       # chunk dati all'LLM
+soglia = -13.3              # punteggio minimo di nemotron; "" = nessun filtro. Task 3: min dei rilevanti (risultati/generazione/soglia.txt)
+temperature = 0
+max_tokens = 8000           # comprende i token di ragionamento
+# limite di lunghezza chiesto nel prompt ("" = nessun limite). Piano 07: "" con uscita risultati/generazione;
+# piano 08, task 3: 90 con uscita risultati/generazione_90
+max_token_risposta = 90
+budget = 5.0                # dollari, su tutti i modelli insieme
+paralleli = 4
+uscita = "risultati/generazione_90"
+modelli = ["deepseek_v41_flash", "kimi_k3", "inkling_2_mini", "qwen38_27b"]
+
+[modello.deepseek_v41_flash]
+id = "deepseek/deepseek-v4.1-flash-1017"
+gruppo = "grande"
+
+[modello.kimi_k3]
+id = "moonshotai/kimi-k3"
+gruppo = "grande"
+
+[modello.inkling_2_mini]
+id = "thinkingmachines/inkling-2-mini"
+gruppo = "locale"           # MoE 26,4B, 3,4B attivi
+
+[modello.qwen38_27b]
+id = "qwen/qwen3.8-27b"
+gruppo = "locale"           # 27B densi
